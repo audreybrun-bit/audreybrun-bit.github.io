@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glossaire collaboratif – Étude de cas | Audrey Brun</title>
+  <style>
+    body { font-family: system-ui, Arial, sans-serif; font-size: 18px; line-height: 1.6; color: #1f2937; max-width: 860px; margin: 0 auto; padding: 24px; }
+    h1 { font-size: 2rem; margin-bottom: 0.25rem; }
+    h2 { font-size: 1.4rem; margin-top: 2.5rem; border-bottom: 2px solid #e5e7eb; padding-bottom: 0.3rem; }
+    .meta { color: #4b5563; }
+    .badge { display: inline-block; background: #eef2ff; color: #3730a3; border-radius: 999px; padding: 2px 12px; margin: 2px; font-size: 0.9rem; }
+    img, video { width: 100%; height: auto; border: 1px solid #e5e7eb; border-radius: 8px; margin-top: 12px; }
+    .video { position: relative; aspect-ratio: 16 / 9; margin-top: 12px; }
+    .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: 8px; }
+    figcaption { font-size: 0.9rem; color: #4b5563; }
+    .btn { display: inline-block; background: #1e40af; color: #fff; padding: 12px 20px; border-radius: 8px; text-decoration: none; margin-top: 8px; }
+    .btn:focus, .btn:hover { background: #1e3a8a; outline: 3px solid #93c5fd; }
+    a { color: #1e40af; }
+  </style>
+</head>
+<body>
+ 
+  <p><a href="../">← Retour au portfolio</a></p>
+ 
+  <h1>Glossaire collaboratif</h1>
+  <p class="meta">Projet de groupe – Master 2 IPM, Université de Lille</p>
+  <p>
+    <span class="badge">[Compétence 1]</span>
+    <span class="badge">[Compétence 2]</span>
+    <span class="badge">[Outil]</span>
+  </p>
+ 
+  <h2>Démonstration</h2>
+  <div class="video">
+    <iframe src="https://www.youtube-nocookie.com/embed/CMc-yxj6i04" title="Démonstration du glossaire collaboratif" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <p><a class="btn" href="https://indiana.byethost17.com/collaborative_glossary/index.php/?i=3" target="_blank" rel="noopener">Tester le glossaire en ligne</a></p>
+ 
+  <h2>Contexte</h2>
+  <p>[À quoi sert le glossaire, pour quel public, dans quel cours.]</p>
+ 
+  <h2>Ma mission</h2>
+  <p>[Ton rôle précis dans le groupe.]</p>
+ 
+  <h2>Actions</h2>
+  <ul>
+    <li>[Action 1]</li>
+    <li>[Action 2]</li>
+    <li>[Action 3]</li>
+  </ul>
+ 
+  <h2>Aperçu</h2>
+  <figure>
+    <img src="images/glossaire-accueil.png" alt="[Décrire l'écran d'accueil du glossaire]">
+    <figcaption>[Légende : page d'accueil]</figcaption>
+  </figure>
+  <figure>
+    <img src="images/glossaire-recherche.png" alt="[Décrire l'écran de recherche du glossaire]">
+    <figcaption>[Légende : recherche d'un terme]</figcaption>
+  </figure>
+ 
+  <h2>Résultats et apprentissages</h2>
+  <p>[Ce que le projet a produit, ce que tu as appris.]</p>
+ 
+  <h2>Valeur pour un employeur</h2>
+  <p>[Ce que ce projet prouve que tu sais faire.]</p>
+ 
+  <h2>Équipe</h2>
+  <p>[Noms de tes collègues du groupe.]</p>
+ 
+  <p><a href="../">← Retour au portfolio</a></p>
+ 
+</body>
+</html>
+ 

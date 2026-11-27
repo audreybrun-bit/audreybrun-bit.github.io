@@ -1,27 +1,28 @@
 <!DOCTYPE html> <!-- Déclarer le document comme HTML5 -->
 <html lang="fr"> <!-- Spécifier que la langue principale est le français -->
-
+ 
 <head> <!-- Démarrer la section d'en-tête -->
   <meta charset="UTF-8"> <!-- Définir l'encodage pour afficher tous les caractères français -->
   <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <!-- Rendre la page responsive sur mobiles/tablettes -->
   <title>RunSync – Semelles connectées</title> <!-- Donner le titre qui s'affiche dans l’onglet du navigateur -->
   <link rel="stylesheet" href="styles.css"> <!-- Relier le fichier de style principal -->
+  <link rel="stylesheet" href="alignement.css"> <!-- Corriger l'alignement des 3 tuiles avantages -->
   <!-- Importer les polices Google Fonts pour titres et textes -->
   <link href="https://fonts.googleapis.com/css?family=Montserrat:700&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css?family=Inter:400,700&display=swap" rel="stylesheet">
 </head>
-
+ 
 <body> <!-- Commencer le corps visible du site -->
-
+ 
   <!-- Créer l'en-tête principal avec navigation -->
   <header>
     <div class="header-flex"> <!-- Aligner logo, menu et bouton en flexbox -->
-
+ 
       <div class="logo"> <!-- Encadrer le logo -->
         <img src="image/logo.jpg" alt="Logo RunSync" class="logo-img"> <!-- Afficher le logo du site -->
       </div>
-
+ 
       <nav> <!-- Définir le menu de navigation principal -->
         <ul>
           <!-- Lister les liens de navigation du site (Accueil, Produit, etc.) -->
@@ -34,13 +35,13 @@
               data-tooltip="Entrez en contact avec notre équipe !">Contact</a></li>
         </ul>
       </nav>
-
+ 
       <a href="contact.html" class="btn-main">Essayez
         RunSync</a><!-- Ajouter un bouton d'appel à l'action principal -->
-
+ 
     </div>
   </header>
-
+ 
   <!-- Créer la section de présentation principale avec un bandeau hero -->
   <section class="hero">
     <div class="hero-flex"> <!-- Disposer le contenu en 2 colonnes (texte + image) -->
@@ -61,7 +62,7 @@
       </div>
     </div>
   </section>
-
+ 
   <!-- Créer la section avantages du produit en 3 colonnes -->
   <section class="highlights">
     <div class="highlights-flex"> <!-- Définir la grille en trois colonnes -->
@@ -76,7 +77,7 @@
       <!-- Carte 2 : Progression sur-mesure -->
       <div class="highlight-card highlight-progression">
         <img class="carousel-img active" src="image/progression.png" alt="Progression sur-mesure">
-        <img class="carousel-img" src="image/progression300.png" alt="Progression sur-mesure">
+        <img class="carousel-img" src="image/progression chat.png" alt="Progression sur-mesure">
         <h3>Progression sur-mesure</h3>
         <p>Suivi biomécanique, statistiques, coaching adapté à vos objectifs.</p>
       </div>
@@ -89,7 +90,7 @@
       </div>
     </div>
   </section>
-
+ 
   <!-- Créer le simulateur interactif de foulée -->
   <section class="simulateur-section" id="simulateur">
     <div class="simulateur-flex">
@@ -106,30 +107,30 @@
             <option>Intermédiaire</option>
             <option>Avancé</option>
           </select>
-
+ 
           <label for="objectif">Votre objectif :</label>
           <select id="objectif">
             <option>Endurance</option>
             <option>Vitesse</option>
             <option>Prévention blessures</option>
           </select>
-
+ 
           <button type="submit" class="btn-main">Voir mon analyse</button>
         </form>
         <div id="analyseResult" class="analyse-result"></div>
       </div>
-
+ 
       <!-- Colonne droite : visuel attractif -->
       <div class="simulateur-visuel-block">
         <img src="image/footprint.jpg" alt="Empreinte semelle RunSync" class="simulateur-img">
         <div class="simulateur-note">
-          <strong>50 000 foulées déjà analysées !</strong><br>
+          <strong>50 000 foulées déjà analysées !</strong><br>
           <span>Rejoignez les runners qui optimisent leur pratique grâce à RunSync.</span>
         </div>
       </div>
     </div>
   </section>
-
+ 
   <!-- Mettre en avant la technologie du produit -->
   <section class="focus-produit">
     <div class="produit-flex"> <!-- Deux colonnes : image / explication technique -->
@@ -144,7 +145,7 @@
       </div>
     </div>
   </section>
-
+ 
   <!-- Ajouter une section témoignages avec trois cartes -->
   <section class="temoignages">
     <div class="temoignages-flex"> <!-- Placer les témoignages en trois colonnes -->
@@ -168,7 +169,7 @@
       <a href="contact.html" class="btn-main">Rejoignez la communauté RunSync !</a>
     </div>
   </section>
-
+ 
   <!-- Définir le pied de page avec mentions légales -->
   <footer>
     <div> <!-- Centrer les éléments du footer -->
@@ -179,9 +180,10 @@
       <span id="clock"></span>
     </div>
   </footer>
-
+ 
   <!-- Relier le script principal JS pour les effets et l'interactivité -->
   <script src="script.js"></script>
 </body>
-
+ 
 </html> <!-- Fin du document HTML -->
+ 

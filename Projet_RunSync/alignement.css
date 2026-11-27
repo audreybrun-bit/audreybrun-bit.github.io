@@ -1,0 +1,19 @@
+/* === Réalignement des 3 tuiles avantages (page d'accueil) === */
+.highlights-flex {
+  align-items: stretch;            /* Même hauteur pour les 3 tuiles */
+}
+.highlight-card {
+  justify-content: flex-start;     /* Contenu aligné en haut de chaque tuile */
+  padding-top: calc(180px + 2rem); /* Réserver la place de l'image (même valeur que height ci-dessous) */
+}
+.carousel-img {
+  position: absolute;              /* Superposer les 2 images au lieu de les empiler */
+  top: 1.2rem;
+  left: 1rem;
+  width: calc(100% - 2rem);
+  height: 180px;                   /* Même hauteur d'image dans les 3 tuiles */
+  object-fit: cover;               /* Remplir le cadre sans déformer */
+  object-position: center 22%;     /* Cadrage réglé pour garder le texte intégré entier dans les 3 images */
+  border-radius: 6px;
+}
+ 

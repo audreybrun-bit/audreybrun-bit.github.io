@@ -1,0 +1,175 @@
+<!DOCTYPE html> <!-- Déclarer le document comme HTML5 -->
+<html lang="fr"> <!-- Spécifier la langue principale du document -->
+
+<head>
+  <meta charset="UTF-8"> <!-- Définir l'encodage des caractères -->
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"> <!-- Permettre l'affichage responsive -->
+  <title>RunSync – Contact</title> <!-- Définir le titre de la page dans l'onglet -->
+
+  <!-- Lier la feuille de styles principale -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- Lier les polices utilisées sur le site -->
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Inter:400,700&display=swap" rel="stylesheet">
+</head>
+
+<body> <!-- Lancer le contenu visible -->
+
+  <!-- Créer l'en-tête principal avec navigation -->
+  <header>
+    <div class="header-flex"> <!-- Aligner logo, menu et bouton en flexbox -->
+
+      <div class="logo"> <!-- Encadrer le logo -->
+        <img src="image/logo.jpg" alt="Logo RunSync" class="logo-img"> <!-- Afficher le logo du site -->
+      </div>
+
+      <nav> <!-- Définir le menu de navigation principal -->
+        <ul>
+          <!-- Lister les liens de navigation du site (Accueil, Produit, etc.) -->
+          <li><a href="index.html" class="tooltip-link" data-tooltip="Retour à la page d’accueil !">Accueil</a></li>
+          <li><a href="produit.html" class="tooltip-link" data-tooltip="Découvrez nos semelles innovantes !">Produit</a>
+          </li>
+          <li><a href="equipe.html" class="tooltip-link" data-tooltip="Vous êtes entre de bonnes mains !">Équipe</a>
+          </li>
+          <li><a href="contact.html" class="tooltip-link"
+              data-tooltip="Entrez en contact avec notre équipe !">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="contact.html" class="btn-main">Essayez
+        RunSync</a><!-- Ajouter un bouton d'appel à l'action principal -->
+
+    </div>
+  </header>
+
+  <main> <!-- Démarrer le contenu principal -->
+
+    <!-- Créer le bandeau hero de contact -->
+    <section class="hero">
+      <div class="container">
+        <h1>Envie de rejoindre l’aventure ?</h1>
+        <p>Des questions sur RunSync, une envie de tester nos semelles, ou de rejoindre notre communauté ? Écrivez-nous, on vous répond vite !</p>
+      </div>
+    </section>
+
+    <!-- Créer la grille principale à 2 colonnes pour Contact -->
+    <section class="contact-main">
+      <div class="container contact-flex"> <!-- Activer flex pour disposer deux colonnes -->
+
+        <!-- Colonne de gauche : formulaire de contact -->
+        <div class="contact-form-block">
+          <h2>Formulaire de contact</h2>
+          <form class="contact-form">
+            <label for="prenom">Prénom</label>
+            <input type="text" id="prenom" name="prenom" required>
+
+            <label for="nom">Nom</label>
+            <input type="text" id="nom" name="nom" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required rows="4"></textarea>
+
+            <button type="submit" class="btn-main">Envoyer</button>
+          </form>
+        </div>
+
+        <!-- Colonne de droite : blocs infos verticaux -->
+        <div class="contact-infos">
+
+          <!-- Bloc "Testez RunSync en avant-première" -->
+          <div class="contact-demo-block">
+            <h3>Testez RunSync en avant-première</h3>
+            <p>Laissez votre email pour être recontacté·e pour une démo exclusive !</p>
+            <form class="demo-form">
+              <input type="email" id="email-demo" name="email-demo" placeholder="Votre email" required>
+              <button type="submit" class="btn-outline">Demander une démo</button>
+            </form>
+          </div>
+
+          <!-- Bloc "Où nous trouver" -->
+          <div class="contact-coords-block">
+            <h3>Où nous trouver</h3>
+            <address>
+              <strong>RunSync – Running</strong>
+              104 Boulevard des Belges, 69006 Lyon
+            </address>
+            <div class="map-container">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d11133.75281531353!2d4.8284312!3d45.7624076!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47f4ea8e983cbf17%3A0xd7ff51cf756aa77b!2sRRUNNING%20LYON!5e0!3m2!1sfr!2sfr!4v1763719857902!5m2!1sfr!2sfr"
+                allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+
+          <!-- Bloc réseaux sociaux -->
+          <div class="contact-socials-block full-width-socials">
+            <h3>Rejoignez-nous sur les réseaux</h3>
+            <div class="socials">
+              <a href="https://www.instagram.com" class="instagram" aria-label="Instagram" target="_blank">
+                <img src="image/instagram.jpg" alt="Instagram">
+              </a>
+              <a href="https://www.strava.com" class="strava" aria-label="Strava" target="_blank">
+                <img src="image/strava.png" alt="Strava">
+              </a>
+            </div>
+            <p>Participez aux discussions, aux défis et à la communauté RunSync !</p>
+          </div>
+
+        </div> <!-- Fin de la colonne "infos" -->
+
+      </div> <!-- Fin de la grille principale contact-flex -->
+    </section> <!-- Fin section contact-main -->
+
+    <!-- Placer la section FAQ après le bloc contact -->
+    <section id="faqSection">
+      <h2>FAQ – Questions fréquentes</h2>
+
+      <div class="faq-item">
+        <div class="faq-question">Quels sont vos horaires d’ouverture ?</div>
+        <div class="faq-answer">
+          Nous sommes ouverts :
+          Du lundi au vendredi : 9h – 18h
+          Le samedi : 9h – 12h.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">Comment fonctionne RunSync ?</div>
+        <div class="faq-answer">
+          RunSync suit vos séances de course et vous donne des conseils personnalisés.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">Comment voir mes résultats?</div>
+        <div class="faq-answer">
+          Tous vos résultats sont visibles dans l’onglet “Mon historique” sur votre compte.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">Quels moyens de paiement acceptez-vous ?</div>
+        <div class="faq-answer">
+          Carte bancaire, Virement, Espèces
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Définir le pied de page avec mentions légales -->
+  <footer>
+    <div> <!-- Centrer les éléments du footer -->
+        RunSync © 2025 – Innovons ensemble pour chaque foulée.
+    </div>
+    <!-- Afficher l'horloge numérique mise à jour par JS -->
+    <div id="horloge-footer">
+      <span id="clock"></span>
+    </div>
+  </footer>
+
+  <!-- Lier le fichier de scripts JS -->
+  <script src="script.js"></script>
+</body>
+</html>

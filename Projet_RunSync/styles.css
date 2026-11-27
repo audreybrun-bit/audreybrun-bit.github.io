@@ -1,0 +1,874 @@
+/* =============================
+   Définir la palette de couleurs principale avec CSS variables
+============================= */
+:root {
+  --bleu-nuit: #0B2A4A;              /* Stocker le bleu nuit pour l'ensemble du site */
+  --bleu-electrique: #1A73E8;         /* Utiliser un bleu vif comme couleur dynamique */
+  --vert-vitalite: #3BC77F;           /* Ajouter un vert pour signaler l’énergie/positif */
+  --gris-clair: #F3F5F7;              /* Prévoir un gris clair comme couleur de fond douce */
+  --gris-fonce: #2E2E2E;              /* Employer un gris foncé pour le texte lisible */
+  --blanc: #fff;                      /* Garder le blanc pur pour contrastes et fonds */
+}
+
+/* ===================
+   Appliquer les styles de base sur tout le site
+=================== */
+body {
+  margin: 0;                                            /* Annuler les marges de base du navigateur */
+  font-family: 'Inter', Arial, sans-serif;              /* Choisir une police lisible et moderne */
+  color: var(--gris-fonce);                             /* Régler la couleur du texte principal */
+  background: var(--gris-clair);                        /* Définir un fond gris clair pour la page */
+}
+
+/* ====================================
+   Styliser la barre de navigation et l’en-tête du site
+===================================== */
+header {
+  background: var(--blanc);                             /* Mettre un fond blanc discret pour l’en-tête */
+  box-shadow: 0 2px 8px rgba(11,42,74,0.07);            /* Ajouter une ombre légère en bas du header */
+  position: sticky; top: 0; z-index: 99;                /* Garder le header visible en haut lors du scroll */
+}
+.header-flex {
+  display: flex;align-items: center;                   /* Placer les éléments en ligne et aligner verticalement */
+  justify-content: space-between;                       /* Écarter le logo et la navigation sur la largeur */
+  max-width: 1100px; margin: auto; padding: 1rem 2rem;  /* Limiter la largeur de la barre et ajouter de l'espace */
+}
+.logo {
+  display: flex; align-items: center;                   /* Afficher logo et texte alignés verticalement */
+  font-family: 'Montserrat', Arial Black, sans-serif;   /* Utiliser une police marquée pour le logo */
+  font-size: 1.8rem; color: var(--bleu-nuit);           /* Colorer le texte du logo en bleu nuit */
+}
+.logo-img { width: 200px; object-fit: contain; margin-right: 14px; }    /* Fixer la taille du logo et l'espacer */
+/* Animation rotation du logo au survol */
+.logo-img {
+  transition: transform 0.6s ease-in-out;
+  cursor: pointer;
+}
+
+.logo-img:hover {
+  transform: rotate(360deg);
+}
+/* Infobulles sur les liens de navigation */
+.tooltip-link {
+  position: relative;
+  cursor: pointer;
+}
+
+.tooltip-link::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: -35px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--bleu-nuit);
+  color: var(--blanc);
+  padding: 0.5em 0.9em;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease, bottom 0.3s ease;
+  z-index: 100;
+  font-family: 'Inter', Arial, sans-serif;
+  font-weight: 400;
+}
+
+/* Petite flèche pointant vers le haut */
+.tooltip-link::before {
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 6px solid transparent;
+  border-bottom-color: var(--bleu-nuit);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease, bottom 0.3s ease;
+  z-index: 100;
+}
+
+/* Afficher l'infobulle au survol */
+.tooltip-link:hover::after {
+  opacity: 1;
+  bottom: -40px;
+}
+
+.tooltip-link:hover::before {
+  opacity: 1;
+  bottom: -14px;
+}
+
+/* ===================
+   Styliser les liens et le menu principal
+=================== */
+.tooltip-link {
+  position: relative;                                  /* Activer le positionnement relatif pour les infobulles */
+  cursor: pointer;                                     /* Afficher la main au survol pour indiquer un lien */
+}
+nav ul {
+  display: flex; gap: 1.5rem;                          /* Aligner horizontalement et espacer les éléments du menu */
+  list-style: none; margin: 0; padding: 0;             /* Retirer les puces et les marges par défaut */
+}
+nav ul li a {
+  color: var(--bleu-nuit);                             /* Mettre les liens en bleu nuit */
+  text-decoration: none;                               /* Enlever le soulignement par défaut */
+  font-weight: 700;
+  font-family: 'Montserrat', Arial Black, sans-serif;  /* Employer la police branding */
+}
+
+/* ===================
+   Gérer les boutons utilisés partout sur le site
+=================== */
+.btn-main, .btn-outline {
+  border-radius: 8px;                                  /* Arrondir les coins des boutons */
+  padding: 0.8em 1.3em;                                /* Ajouter de l’espace à l’intérieur */
+  font-family: 'Montserrat', Arial Black, sans-serif;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: background 0.2s, box-shadow 0.2s;        /* Ajouter une transition douce sur hover */
+  border: none;
+  text-decoration: none;
+  display: inline-block;
+  cursor: pointer;                                     /* Utiliser le curseur main */
+}
+.btn-main {
+  background: var(--bleu-electrique); color: var(--blanc);    /* Appliquer couleurs principales aux boutons principaux */
+}
+.btn-main:hover {
+  background: #349cfc; box-shadow: 0 3px 10px rgba(26,115,232,.15); /* Changer la couleur et ajouter une ombre au survol */
+}
+.btn-outline {
+  background: none; color: var(--bleu-electrique);
+  border:2px solid var(--bleu-electrique);                    /* Bouton transparent, bordure bleue */
+}
+.btn-outline:hover {
+  background: var(--bleu-electrique); color: var(--blanc);    /* Remplir au survol, texte blanc */
+}
+
+/* ===================
+   Créer la section Hero (bandeau d’accueil)
+=================== */
+.hero {
+  background: linear-gradient(to right, var(--bleu-nuit), var(--bleu-electrique));   /* Appliquer un dégradé bleu horizontal */
+  color: var(--blanc);                             /* Colorer le texte en blanc pour le contraste */
+  padding: 2rem 0;                                 /* Ajouter de l’espace vertical */
+  box-shadow: 0 6px 24px rgba(26,115,232,0.12);    /* Ajouter une ombre douce */
+}
+
+/* ===================
+   Mettre en page le contenu de la section Hero
+=================== */
+.hero-flex {
+  display: flex;                                   /* Utiliser flexbox */
+  align-items: center;                             /* Aligner verticalement les deux colonnes */
+  justify-content: center;                         /* Centrer le tout sur la largeur */
+  max-width: 1100px;
+  margin: auto;
+}
+
+.hero-img {
+  display: flex; justify-content: center; align-items: center; min-height: 160px; width: 100%; /* Centrer l’image du coureur */
+}
+.hero-img img {
+  max-height: 150px; width: auto; display: block; border-radius: 14px; margin: 0; /* Contrôler la taille et arrondir l’image */
+}
+.hero h1 {
+  font-family: 'Montserrat', Arial Black, sans-serif;
+  font-size: 2.7rem; line-height: 1;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+.hero p {
+  font-size: 1.2rem; margin: 1rem 0; text-align: center;
+}
+.hero-buttons {
+  display: flex; justify-content: center; gap: 1rem; margin-top: 1rem;
+}
+
+/* ===============================
+   Créer la section Points forts (avantages produits)
+=============================== */
+.highlights {
+  background: var(--blanc);                       /* Utiliser un fond blanc pour le contraste */
+  margin: 0 auto 2.5rem auto;                     /* Centrer, espacer la section */
+  padding: 2rem 0;                                /* Ajouter de l’espace autour du contenu */
+  position: relative; z-index: 1;
+  width: 100%;
+}
+.highlights-flex {
+  display: flex; justify-content: center;
+  align-items: center; gap: 2rem;
+  max-width: 1100px; margin: auto;
+}
+.highlight-card {
+  flex: 1 1 200px; min-width: 200px;
+  background: var(--blanc); border-radius: 8px;
+  box-shadow: 0 4px 18px rgba(26,115,232,0.07);
+  padding: 1.2rem 1rem; text-align: center;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+}
+.highlight-prevention { background-color: #E3F0FA; }
+.highlight-progression { background-color: #E3F0FA; }
+.highlight-securite { background-color: #E3F0FA; }
+
+/* ===================
+   Gérer les images de carrousel avec effet fondu
+=================== */
+.carousel-img {
+  width: 100%; height: auto;
+  opacity: 0; z-index: 0;
+  transition: opacity 0.7s ease-in-out;             /* Ajouter effet fondu sur apparition/disparition */
+}
+.carousel-img.active {
+  opacity: 1; z-index: 1;                          /* Afficher seulement l’image active */
+}
+.highlight-card { position: relative; min-height: 175px; }
+
+/* =========================
+   Créer la section simulateur de foulée
+========================= */
+.simulateur {
+  background: var(--gris-clair); padding:2.2rem 0;
+}
+.simulateur-flex {
+  display: flex; align-items:center;
+  max-width:1100px; margin:auto; gap:2rem;
+}
+.simulateur form {
+  display:flex; flex-direction:column;
+  gap:0.6rem; max-width:320px;
+}
+.simulateur-img {
+  max-width:200px; margin-left:2rem; border-radius:12px;
+}
+.analyse-result {
+  margin-top:1.2rem; font-weight:bold;
+}
+/* Section simulateur bien encadrée et dynamique */
+.simulateur-section {
+  background: var(--blanc);
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(26,115,232,0.07);
+  padding: 2.5rem 0;
+  margin-bottom: 2.2rem;
+}
+
+/* Section simulateur de foulée sur fond très clair et encadré */
+.simulateur {
+  background: #ffffff;                /* Blanc pur pour contraster avec ton gris-clair global */
+  padding: 2.5rem 0;
+}
+
+.simulateur-flex {
+  display: flex;
+  align-items: flex-start;
+  max-width: 1100px;
+  margin: auto;
+  gap: 2rem;
+}
+
+.simulateur-form-block {
+  flex-basis: 70%;
+}
+
+/* Bloc formulaire dans une "carte" claire */
+.simulateur form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  max-width: 340px;
+  background: #F9FBFF;               /* Très léger bleu/gris clair pour faire ressortir le bloc */
+  padding: 1.4rem 1.2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(26,115,232,0.06);
+}
+
+.simulateur label {
+  font-weight: bold;
+  margin-bottom: 0.2rem;
+}
+
+.simulateur select {
+  padding: 0.5rem;
+  border-radius: 7px;
+  border: 1px solid #d6e5f8;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Image + un peu plus de valeur visuelle */
+.simulateur-img {
+  max-width: 220px;
+  margin-left: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.analyse-result {
+  margin-top: 1.2rem;
+  font-weight: bold;
+  color: var(--bleu-electrique);
+}
+
+.simulateur-form label {
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+}
+.simulateur-form select,
+.simulateur-form button {
+  margin-bottom: 0.7rem;
+  width: 100%;
+  max-width: 100%;
+}
+.simulateur-form button {
+  margin-top: 0.7rem;
+  align-self: flex-start;
+}
+
+.analyse-result {
+  margin-top: 1.1rem;
+  font-weight: bold;
+  color: var(--bleu-electrique);
+}
+
+/* Colonne visuelle */
+.simulateur-visuel-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 220px;
+  padding: 1rem 0;
+  padding-top: 54px;
+}
+
+.simulateur-img {
+  max-width: 190px;
+  border-radius: 16px;
+  margin-bottom: 1.2rem;
+  box-shadow: 0 2px 7px rgba(59,199,127,0.08);
+}
+
+.simulateur-note {
+  font-size: 1.04em;
+  background: var(--vert-vitalite);
+  color: var(--blanc);
+  padding: 0.7em 1em;
+  border-radius: 9px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(59,199,127,0.09);
+}
+
+/* ==========================
+   Styliser la section Focus Produit
+=========================== */
+.focus-produit { background: var(--blanc); padding:2.4rem 0;}
+.produit-flex { display: flex; align-items: center; max-width:1100px; margin:auto; gap:2rem;}
+.focus-img { max-width:215px; border-radius:14px;}
+.focus-produit h2 {
+  color: var(--bleu-nuit); font-family: 'Montserrat', Arial Black, sans-serif;
+}
+
+/* ============================
+   Styliser section témoignages et communauté
+============================ */
+.temoignages {
+  background: linear-gradient(90deg, var(--bleu-nuit) 0, var(--bleu-electrique) 90%);
+  color:var(--blanc); padding:2.4rem 0;
+}
+.temoignages-flex {
+  display: flex; justify-content:center; max-width:900px; margin:auto; gap:1.5rem;
+}
+.temoignage-card {
+  flex:1; min-width:180px; background:rgba(255,255,255,0.10);
+  border-radius:8px; padding:1.2rem 1rem;
+  display: flex; flex-direction: column; align-items: center;
+}
+.temoignage-img {
+  width:56px; height:56px; object-fit:cover; border-radius:100px; margin-bottom: 10px;
+}
+.temoignage-card p {
+  white-space: break-spaces;
+}
+.cta-commu { text-align:center; margin-top:1.4rem;}
+.cta-commu .btn-main { margin:0.7rem auto 0 auto; }
+
+/* =================
+   Styliser le pied de page (footer)
+================= */
+footer {
+  background: var(--bleu-nuit); color:var(--blanc); padding:1.2rem 0;
+  text-align: center;
+}
+
+/* =========================
+   Styliser l’horloge en bas de page
+========================= */
+#horloge-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 1rem;
+}
+#clock {
+  background: rgba(255,255,255,0.10); border: 2px solid var(--vert-vitalite);
+  color: var(--blanc); padding: 0.5rem 1.2rem; border-radius: 12px;
+  font-weight: bold; font-size: 1.25rem; text-align: center; min-width: 140px;
+  letter-spacing: 0.09em; box-shadow: 0 2px 9px rgba(59,199,127,0.10);
+  transition: background 0.4s, color 0.4s, border 0.4s;
+}
+
+/* =========================
+   Organisation de la page contact (formulaires, FAQ, carte, réseaux)
+========================= */
+/* Pour le bloc adresse et carte Google Map */
+.contact-coords-block address {
+  display: flex; justify-content: center; flex-direction: column; align-items: center; gap: 10px;
+}
+.map-container { text-align: center; margin-top: 10px; }
+.map-container iframe { width: 100%; max-width: 400px; height: 400px; border: 0; }
+.socials { display: flex; gap: 80px; justify-content: center; align-items: center; margin-top: 20px; }
+.socials a img {
+  width: 60px; height: 60px; object-fit: contain;
+  transition: transform 0.3s ease, opacity 0.3s ease; cursor: pointer;
+}
+.socials a:hover img { transform: scale(1.2); opacity: 0.8; }
+.full-width-socials { width: 100%; text-align: center; margin-top: 20px; }
+.full-width-socials .socials {
+  display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;
+}
+.full-width-socials .socials a img { width: 50px; height: 50px; object-fit: contain; }
+
+/* Bloc Testez RunSync – Demo */
+.demo-form { display: flex; flex-direction: column; gap: 0.8rem; }
+.demo-form input { width: 50%; box-sizing: border-box; padding: 0.7rem; border-radius: 7px; border: 1px solid #d6e5f8; background: var(--gris-clair); font-family: 'Inter', sans-serif; font-size: 1rem; max-width: 100%; }
+.demo-form button { margin-top: 0.5rem; align-self: flex-start; }
+
+/* Section FAQ */
+#faqSection { margin-top: 50px; padding: 20px; background-color: #f9f9f9; border-top: 2px solid #3BC77F; max-width: 800px; margin-left: auto; margin-right: auto; font-family: Arial, sans-serif;}
+#faqSection h2 { text-align: center; color: #3BC77F; margin-bottom: 20px;}
+.faq-item { border-bottom: 1px solid #ddd; padding: 10px 0; }
+.faq-question { font-weight: bold; color: #333; cursor: pointer; transition: color 0.3s; }
+.faq-question:hover { color: #3BC77F;}
+.faq-answer { display: none; padding: 5px 10px; color: #555; line-height: 1.5; }
+.faq-item.active .faq-answer { display: block; }
+.faq-answer { display: none; }
+.faq-item.active .faq-answer { display: block; }
+
+
+.contact-form {
+  display: flex;
+  flex-direction: column;       /* Empiler tous les éléments verticalement */
+  gap: 0.7rem;                  /* Ajouter de l’espace entre chaque champ */
+  max-width: 320px;             /* Limiter la largeur si tu veux un effet “carte” */
+  margin: 0 auto;               /* Centrer le formulaire dans sa colonne */
+}
+
+.contact-form label {
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;                  /* Prendre toute la largeur dispo dans le form */
+  padding: 0.7rem;
+  border-radius: 7px;
+  border: 1px solid #d6e5f8;
+  background: var(--gris-clair);
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+}
+
+.contact-form button {
+  margin-top: 0.8rem;
+  align-self: flex-start;        /* Commencer le bouton à gauche */
+}
+/* Organiser la zone de contact en deux colonnes (gauche = formulaire, droite = infos) */
+.contact-flex {
+  display: flex;                /* Afficher les enfants en ligne (horizontalement) */
+  gap: 2.5rem;                  /* Ajouter de l’espace entre les colonnes */
+  max-width: 1100px;
+  margin: auto;
+  flex-wrap: wrap;              /* Passer en colonne sur petit écran automatiquement */
+}
+
+/* Donner une taille minimale et flexible à chaque colonne */
+.contact-form-block {
+  flex: 1 1 300px;              /* Prendre au moins 300px, mais s’étendre si possible */
+  min-width: 260px;
+}
+
+/* Regrouper les blocs à droite (démo + adresse + réseaux) en colonne */
+.contact-infos {
+  flex: 2 1 320px;              /* Être au moins deux fois plus large, mais flexible */
+  min-width: 280px;
+  display: flex;
+  flex-direction: column;       /* Empiler verticalement les enfants */
+  gap: 1.8rem;
+}
+
+/* Centrer et donner la largeur à 100% des inputs dans le formulaire */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  max-width: 330px;
+  margin: 0 auto;
+}
+
+
+/* =============================
+   Styles spécifiques équipe page (bandeau, cartes, valeurs)
+============================= */
+.team-hero {
+  background: linear-gradient(to right, var(--bleu-nuit), var(--bleu-electrique));
+  color: var(--blanc); width: 100%; text-align: center; padding: 3rem 0 2.2rem 0;
+}
+.section-subtitle { font-family: 'Inter', Arial, sans-serif; font-size: 1.3rem; font-weight: 400; letter-spacing: 0.04em; margin-top: 0.5em; color: var(--vert-vitalite); }
+.equipe-intro { background: var(--blanc); padding: 2rem 0 1rem 0; text-align: center; }
+.equipe-intro-txt { font-size: 1.15rem; color: var(--gris-fonce); margin: 0 auto; max-width: 600px; transition: transform 0.8s cubic-bezier(.6,-0.17,.54,1.31);}
+.equipe-intro-txt:hover { transform: scale(1.02) rotate(-1deg);}
+.team-grid-section { background: var(--gris-clair); padding: 2.2rem 0 2.6rem 0; }
+.team-grid { display: flex; gap: 2rem; justify-content: center; align-items: stretch; flex-wrap: wrap; max-width: 1100px; margin: 0 auto;}
+.team-card { background: var(--blanc); border-radius: 16px; box-shadow: 0 4px 24px rgba(26,115,232,0.07); overflow: hidden; flex: 1 1 260px; max-width: 330px; min-width: 230px; display: flex; flex-direction: column; align-items: center; transition: transform 0.35s cubic-bezier(.65,.25,.38,1.12), box-shadow 0.4s;}
+.team-card:hover { transform: translateY(-7px) scale(1.035); box-shadow: 0 7px 35px 0 rgba(59,199,127,0.15);}
+.team-img-bg { width: 100%; display: flex; justify-content: center; align-items: flex-end; min-height: 170px; transition: background 0.7s; padding-top: 1.2rem; padding-bottom: 1.1rem;}
+.team-bg-bleu { background: var(--bleu-nuit);}
+.team-bg-electrique { background: var(--bleu-electrique);}
+.team-bg-vert { background: var(--vert-vitalite);}
+.team-img { width: 100px; height: 100px; object-fit: cover; background: var(--blanc); border-radius: 80px; border: 3px solid var(--blanc); box-shadow: 0 2px 14px rgba(59,199,127,0.08); transition: box-shadow 0.5s;}
+.team-card:hover .team-img { box-shadow: 0 6px 26px 0 rgba(59,199,127,0.13); }
+.team-info { padding: 1.2rem 1.8rem 1.3rem 1.8rem; text-align: center; flex-grow: 1;}
+.team-info h3 { font-family: 'Montserrat', Arial Black, sans-serif; margin-bottom: 0.4em; font-size: 1.12em; color: var(--bleu-nuit);}
+.team-job { font-weight: 400; color: var(--vert-vitalite); font-size: 0.98em; margin-left: 0.3em;}
+.team-info p { color: var(--gris-fonce); font-size: 1em; margin: 0.4em 0 0 0;}
+.equipe-valeurs { background: var(--blanc); border-top: 2px solid var(--vert-vitalite); padding: 2.2rem 0; text-align: center;}
+.equipe-valeurs h2 { color: var(--vert-vitalite); font-family: 'Montserrat', Arial Black, sans-serif; margin-bottom: 1em; font-size: 1.5em;}
+.valeurs-list { display: flex; gap: 2.2rem; justify-content: center; align-items: center; font-size: 1.15em; font-family: 'Inter', Arial, sans-serif; color: var(--bleu-nuit); list-style: none; padding: 0; margin: 0;}
+.valeurs-list li { background: var(--gris-clair); padding: 0.6em 1.7em; border-radius: 19px; font-weight: 700;}
+
+/* AJOUTE cette règle pour placer un grand cercle blanc derrière la photo */
+.team-img-bg {
+  position: relative;           /* Permet de positionner l’élément "en référence" pour ce qu’on va faire ensuite */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 170px;            /* Hauteur du bloc couleur (garde ce que tu as déjà) */
+  padding-top: 1.2rem;
+  padding-bottom: 1.1rem;
+}
+
+/* LE NOUVEAU : créer un grand rond blanc derrière chaque image */
+.team-img-bg::before {
+  content: "";
+  display: block;
+  position: absolute;
+  width: 140px;    /* AUGMENTER cette valeur pour un cercle plus grand : ex 120px, 140px... */
+  height: 140px;   /* PAREIL ici pour diamètre */
+  background: #fff;
+  border-radius: 60%;   /* Fait un cercle parfait */
+  z-index: 1;           /* Derrière la photo */
+}
+
+/* Mets l’image au premier plan, réduis sa taille si besoin */
+.team-img {
+  width: 120px;             /* Gère la taille de la photo */
+  height: 120px;
+  object-fit: cover;
+  position: relative;
+  z-index: 2;              /* L’image passe AU-DESSUS du rond blanc */
+  border-radius: 80px;
+  border: 3px solid #fff;  /* Garde/ajoute une fine bordure pour bien détacher */
+  box-shadow: 0 2px 14px rgba(59,199,127,0.08);
+  background: var(--blanc);
+  transition: box-shadow 0.5s;
+}
+
+    /* =========================
+       STYLES SPÉCIFIQUES PAGE PRODUIT
+    ========================= */
+
+    /* Container général pour centrer le contenu */
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    /* Hero produit avec sous-titre */
+    .product-hero {
+      text-align: center;
+      padding: 4rem 0;
+    }
+
+    .hero-subtitle {
+      font-size: 1.3rem;
+      color: rgba(255, 255, 255, 0.95);
+      margin-top: 0.5rem;
+    }
+
+    /* Section description produit */
+    .product-description {
+      background: var(--blanc);
+      padding: 3rem 0;
+    }
+
+    .product-description h2 {
+      text-align: center;
+      color: var(--bleu-nuit);
+      font-family: 'Montserrat', Arial Black, sans-serif;
+      font-size: 2rem;
+      margin-bottom: 2.5rem;
+    }
+
+    /* Grille des caractéristiques */
+    .description-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    /* Carte de caractéristique */
+    .feature-card {
+      background: var(--gris-clair);
+      padding: 2rem;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 4px 18px rgba(26, 115, 232, 0.07);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 25px rgba(59, 199, 127, 0.12);
+    }
+
+    .feature-icon {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    .feature-card h3 {
+      color: var(--bleu-nuit);
+      font-family: 'Montserrat', sans-serif;
+      margin-bottom: 0.8rem;
+    }
+
+    /* Section fonctionnalités */
+    .product-features {
+      background: var(--gris-clair);
+      padding: 3rem 0;
+    }
+
+    .product-features h2 {
+      text-align: center;
+      color: var(--bleu-nuit);
+      font-family: 'Montserrat', Arial Black, sans-serif;
+      font-size: 2rem;
+      margin-bottom: 3rem;
+    }
+
+    /* Liste des fonctionnalités */
+    .features-list {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .feature-item {
+      display: flex;
+      gap: 2rem;
+      margin-bottom: 2.5rem;
+      background: var(--blanc);
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(26, 115, 232, 0.05);
+    }
+
+    .feature-number {
+      font-size: 2.5rem;
+      font-weight: bold;
+      color: var(--vert-vitalite);
+      font-family: 'Montserrat', sans-serif;
+      min-width: 60px;
+    }
+
+    .feature-content h3 {
+      color: var(--bleu-nuit);
+      font-family: 'Montserrat', sans-serif;
+      margin-bottom: 0.5rem;
+    }
+
+    /* Section galerie */
+    .product-gallery {
+      background: var(--blanc);
+      padding: 3rem 0;
+    }
+
+    .product-gallery h2 {
+      text-align: center;
+      color: var(--bleu-nuit);
+      font-family: 'Montserrat', Arial Black, sans-serif;
+      font-size: 2rem;
+      margin-bottom: 2.5rem;
+    }
+
+    /* Grille galerie */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+
+    .gallery-item {
+      border-radius: 1px;
+      overflow: hidden;
+      box-shadow: 0 4px 18px rgba(26, 115, 232, 0.07);
+      text-align: center;
+      padding: 2rem;
+    }
+    
+    .gallery-video {
+      grid-column: 1 / -1;
+    }
+
+    .gallery-video video {
+      width: 100%;
+      height: 300px;
+    }
+
+
+    .gallery-img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      background: var(--gris-clair);
+    }
+
+    .gallery-caption {
+      text-align: center;
+      font-weight: bold;
+      color: var(--bleu-nuit);
+      background: var(--blanc);
+    }
+
+    /* Cartes témoignages */
+    .testimonial-card {
+      background: linear-gradient(135deg, var(--bleu-electrique), var(--vert-vitalite));
+      color: var(--blanc);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .testimonial-text {
+      font-size: 1.1rem;
+      font-style: italic;
+      margin-bottom: 1rem;
+      line-height: 1.6;
+      text-align: left;
+    }
+
+    .testimonial-author {
+      font-weight: bold;
+      text-align: right;
+    }
+
+    /* Section FAQ */
+    .product-faq {
+      background: var(--gris-clair);
+      padding: 3rem 0;
+    }
+
+    .product-faq h2 {
+      text-align: center;
+      color: var(--bleu-nuit);
+      font-family: 'Montserrat', Arial Black, sans-serif;
+      font-size: 2rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .faq-list {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .faq-item {
+      background: var(--blanc);
+      margin-bottom: 1rem;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(26, 115, 232, 0.05);
+    }
+
+    .faq-question {
+      padding: 1.5rem;
+      font-weight: bold;
+      color: var(--bleu-nuit);
+      cursor: pointer;
+      transition: background 0.3s;
+      position: relative;
+      padding-right: 3rem;
+    }
+
+    .faq-question:hover {
+      background: var(--gris-clair);
+    }
+
+    /* Flèche indicatrice */
+    .faq-question::after {
+      content: "▼";
+      position: absolute;
+      right: 1.5rem;
+      transition: transform 0.3s;
+    }
+
+    .faq-item.active .faq-question::after {
+      transform: rotate(180deg);
+    }
+
+    .faq-answer {
+      display: none;
+      padding: 0 1.5rem 1.5rem 1.5rem;
+      color: var(--gris-fonce);
+      line-height: 1.6;
+    }
+
+    .faq-item.active .faq-answer {
+      display: block;
+    }
+
+    /* Section CTA finale */
+    .product-cta {
+      background: linear-gradient(to right, var(--bleu-nuit), var(--bleu-electrique));
+      color: var(--blanc);
+      padding: 4rem 0;
+      text-align: center;
+    }
+
+    .product-cta h2 {
+      font-family: 'Montserrat', Arial Black, sans-serif;
+      font-size: 2.2rem;
+      margin-bottom: 1rem;
+    }
+
+    .cta-subtitle {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+      opacity: 0.95;
+    }
+
+    .cta-buttons {
+      display: flex;
+      gap: 1.5rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn-large {
+      padding: 1rem 2.5rem;
+      font-size: 1.1rem;
+    }

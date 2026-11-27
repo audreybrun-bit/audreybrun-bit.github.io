@@ -1,0 +1,264 @@
+<!DOCTYPE html> <!-- Déclarer le document comme HTML5 -->
+<html lang="fr"> <!-- Spécifier que la langue principale est le français -->
+
+<head> <!-- Démarrer la section d'en-tête -->
+  <meta charset="UTF-8"> <!-- Définir l'encodage pour afficher tous les caractères français -->
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <!-- Rendre la page responsive sur mobiles/tablettes -->
+  <title>RunSync – Produit</title> <!-- Donner le titre qui s'affiche dans l’onglet du navigateur -->
+  <link rel="stylesheet" href="styles.css"> <!-- Relier le fichier de style principal -->
+  <!-- Importer les polices Google Fonts pour titres et textes -->
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Inter:400,700&display=swap" rel="stylesheet">
+</head>
+
+<body> <!-- Début du contenu visible de la page -->
+
+  <!-- Créer l'en-tête principal avec navigation -->
+  <header>
+    <div class="header-flex"> <!-- Aligner logo, menu et bouton en flexbox -->
+
+      <div class="logo"> <!-- Encadrer le logo -->
+        <img src="image/logo.jpg" alt="Logo RunSync" class="logo-img"> <!-- Afficher le logo du site -->
+      </div>
+
+      <nav> <!-- Définir le menu de navigation principal -->
+        <ul>
+          <!-- Lister les liens de navigation du site (Accueil, Produit, etc.) -->
+          <li><a href="index.html" class="tooltip-link" data-tooltip="Retour à la page d’accueil !">Accueil</a></li>
+          <li><a href="produit.html" class="tooltip-link" data-tooltip="Découvrez nos semelles innovantes !">Produit</a>
+          </li>
+          <li><a href="equipe.html" class="tooltip-link" data-tooltip="Vous êtes entre de bonnes mains !">Équipe</a>
+          </li>
+          <li><a href="contact.html" class="tooltip-link"
+              data-tooltip="Entrez en contact avec notre équipe !">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="contact.html" class="btn-main">Essayez
+        RunSync</a><!-- Ajouter un bouton d'appel à l'action principal -->
+
+    </div>
+  </header>
+
+  <section class="hero product-hero"> <!-- Section hero avec dégradé bleu -->
+    <div class="container"> <!-- Container pour centrer le contenu -->
+      <h1>RunSync, la semelle connectée qui vous guide</h1> <!-- Titre principal de la page -->
+      <p class="hero-subtitle">Mesurez, analysez, progressez, en toute sécurité.</p> <!-- Sous-titre descriptif -->
+    </div>
+  </section>
+
+  <section class="product-description"> <!-- Section pour présenter les caractéristiques techniques -->
+    <div class="container">
+      <h2>Une technologie de pointe à vos pieds</h2> <!-- Titre de la section -->
+
+      <div class="description-grid"> <!-- Grille pour organiser les caractéristiques en colonnes -->
+
+        <!-- Caractéristique 1 : Capteurs -->
+        <div class="feature-card">
+          <div class="feature-icon">📡</div> <!-- Emoji comme icône visuelle -->
+          <h3>Capteurs intégrés</h3> <!-- Titre de la fonctionnalité -->
+          <p>Dernière génération de capteurs de pression, posture et équilibre pour une analyse biomécanique complète.
+          </p>
+        </div>
+
+        <!-- Caractéristique 2 : Autonomie -->
+        <div class="feature-card">
+          <div class="feature-icon">🔋</div> <!-- Icône représentant l'autonomie -->
+          <h3>Autonomie longue durée</h3>
+          <p>Rechargez rapidement par USB-C. Une charge complète pour plusieurs semaines d'utilisation intensive.</p>
+        </div>
+
+        <!-- Caractéristique 3 : Écoresponsabilité -->
+        <div class="feature-card">
+          <div class="feature-icon">♻️</div> <!-- Icône écologique -->
+          <h3>Matériaux recyclés</h3>
+          <p>Conception écoresponsable avec 85% de matériaux recyclés. Courir en respectant la planète.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="product-features"> <!-- Section listant les fonctionnalités clés -->
+    <div class="container">
+      <h2>Des fonctionnalités qui changent votre course</h2> <!-- Titre de section -->
+
+      <div class="features-list"> <!-- Liste des fonctionnalités avec détails -->
+
+        <!-- Fonctionnalité 1 : Analyse biomécanique -->
+        <div class="feature-item">
+          <div class="feature-number">01</div> <!-- Numéro pour structurer visuellement -->
+          <div class="feature-content">
+            <h3>Analyse biomécanique complète</h3> <!-- Nom de la fonctionnalité -->
+            <p>Détection automatique des déséquilibres et historique détaillé de tous vos runs. Visualisez votre
+              progression au fil des semaines.</p>
+          </div>
+        </div>
+
+        <!-- Fonctionnalité 2 : Retours en temps réel -->
+        <div class="feature-item">
+          <div class="feature-number">02</div>
+          <div class="feature-content">
+            <h3>Retours en temps réel</h3>
+            <p>Vibrations subtiles, LEDs discrètes et alertes de fatigue pour vous guider pendant votre course sans vous
+              distraire.</p>
+          </div>
+        </div>
+
+        <!-- Fonctionnalité 3 : Conseils personnalisés -->
+        <div class="feature-item">
+          <div class="feature-number">03</div>
+          <div class="feature-content">
+            <h3>Conseils et suivi personnalisés</h3>
+            <p>Programmes d'entraînement adaptés à votre niveau, du débutant au marathonien confirmé. RunSync évolue
+              avec vous.</p>
+          </div>
+        </div>
+
+        <!-- Fonctionnalité 4 : Prévention des blessures -->
+        <div class="feature-item">
+          <div class="feature-number">04</div>
+          <div class="feature-content">
+            <h3>Détection d'anomalies</h3>
+            <p>Algorithmes intelligents pour identifier les signaux faibles et prévenir les blessures avant qu'elles
+              n'apparaissent.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       BLOC 3 : GALERIE / SLIDER
+  ========================= -->
+  <section class="product-gallery"> <!-- Section galerie d'images et témoignages -->
+    <div class="container">
+      <h2>RunSync en action</h2> <!-- Titre de la galerie -->
+
+      <!-- Grille d'images et témoignages -->
+      <div class="gallery-grid">
+
+        <!-- Image 1 : Photo de la semelle -->
+        <div class="gallery-item">
+          <img src="image/semelle-connectee.png" alt="Semelle RunSync vue détaillée" class="gallery-img">
+          <p class="gallery-caption">Design ergonomique et discret</p> <!-- Légende de l'image -->
+        </div>
+
+        <!-- Image 2 : Application mobile -->
+        <div class="gallery-item">
+          <img src="image/appli-mobile.png" alt="Interface de l'application RunSync" class="gallery-img">
+          <p class="gallery-caption">Interface intuitive et complète</p>
+        </div>
+
+        <!-- Témoignage 1 -->
+        <div class="gallery-item testimonial-card"> <!-- Carte de témoignage avec style spécial -->
+          <div class="testimonial-content">
+            <p class="testimonial-text">"Je progresse sans blessures grâce à RunSync ! Mes chronos s'améliorent et je
+              cours en toute confiance."</p>
+            <p class="testimonial-author">— Marie L., marathonienne</p> <!-- Attribution du témoignage -->
+          </div>
+        </div>
+
+        <!-- Témoignage 2 -->
+        <div class="gallery-item testimonial-card">
+          <div class="testimonial-content">
+            <p class="testimonial-text">"Les alertes en temps réel m'ont permis de corriger ma foulée. Fini les douleurs
+              aux genoux !"</p>
+            <p class="testimonial-author">— Thomas B., runner débutant</p>
+          </div>
+        </div>
+
+        <div class="gallery-video">
+          <video class="demo-video" preload="metadata" autoplay muted loop playsinline>
+            <source src="image/marathon.mp4"
+              type="video/mp4">
+            Your browser does not support HTML5 video.
+          </video>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       BLOC 4 : FAQ
+  ========================= -->
+  <section class="product-faq"> <!-- Section FAQ avec questions/réponses pliables -->
+    <div class="container">
+      <h2>Questions fréquentes</h2> <!-- Titre de la section FAQ -->
+
+      <div class="faq-list"> <!-- Container pour toutes les questions -->
+
+        <!-- Question 1 : Compatibilité -->
+        <div class="faq-item">
+          <div class="faq-question">Avec quelles chaussures puis-je utiliser RunSync ?</div> <!-- Question cliquable -->
+          <div class="faq-answer"> <!-- Réponse qui s'affiche au clic -->
+            <p>RunSync est compatible avec 90% des modèles de chaussures de running du marché. La semelle s'adapte
+              parfaitement aux pointures 36 à 48.</p>
+          </div>
+        </div>
+
+        <!-- Question 2 : Entretien -->
+        <div class="faq-item">
+          <div class="faq-question">Comment nettoyer ma semelle RunSync ?</div>
+          <div class="faq-answer">
+            <p>Nettoyez simplement avec un chiffon humide et du savon doux. Ne pas immerger dans l'eau. Séchez à l'air
+              libre, pas de sèche-linge.</p>
+          </div>
+        </div>
+
+        <!-- Question 3 : Confidentialité -->
+        <div class="faq-item">
+          <div class="faq-question">Mes données sont-elles protégées ?</div>
+          <div class="faq-answer">
+            <p>Absolument. RunSync applique le principe de privacy by design. Toutes vos données sont chiffrées de bout
+              en bout et stockées sur des serveurs sécurisés en France. Vous gardez le contrôle total de vos
+              informations.</p>
+          </div>
+        </div>
+
+        <!-- Question 4 : Durabilité -->
+        <div class="faq-item">
+          <div class="faq-question">Quelle est la durée de vie de la semelle ?</div>
+          <div class="faq-answer">
+            <p>RunSync est conçue pour durer minimum 2 ans avec une utilisation régulière (3-4 runs par semaine). La
+              batterie maintient 80% de sa capacité après 500 cycles de charge.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       BLOC 5 : APPELS À L'ACTION
+  ========================= -->
+  <section class="product-cta" id="cta-section"> <!-- Section CTA avec fond dégradé -->
+    <div class="container">
+      <h2>En avant vers plus de plaisir et moins de blessures !</h2> <!-- Message motivant -->
+      <p class="cta-subtitle">Rejoignez les milliers de coureurs qui ont transformé leur pratique avec RunSync</p>
+
+      <div class="cta-buttons"> <!-- Container pour aligner les boutons -->
+        <a href="contact.html" class="btn-main btn-large">Essayez RunSync</a> <!-- Bouton principal bleu -->
+        <a href="index.html#simulateur" class="btn-main btn-large">Simulez votre foulée</a>
+        <!-- Bouton secondaire transparent -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Définir le pied de page avec mentions légales -->
+  <footer>
+    <div> <!-- Centrer les éléments du footer -->
+      RunSync © 2025 – Innovons ensemble pour chaque foulée.
+    </div>
+    <!-- Afficher l'horloge numérique mise à jour par JS -->
+    <div id="horloge-footer">
+      <span id="clock"></span>
+    </div>
+  </footer>
+
+  <!-- Relier le script principal JS pour les effets et l'interactivité -->
+  <script src="script.js"></script>
+</body>
+
+</html>

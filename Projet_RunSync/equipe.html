@@ -1,0 +1,140 @@
+<!DOCTYPE html> <!-- Déclarer le document comme HTML5 -->
+<html lang="fr"> <!-- Spécifier que la langue principale est le français -->
+
+<head> <!-- Démarrer la section d'en-tête -->
+  <meta charset="UTF-8"> <!-- Définir l'encodage pour afficher tous les caractères français -->
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <!-- Rendre la page responsive sur mobiles/tablettes -->
+  <title>RunSync – Équipe</title> <!-- Donner le titre qui s'affiche dans l’onglet du navigateur -->
+  <link rel="stylesheet" href="styles.css"> <!-- Relier le fichier de style principal -->
+  <!-- Importer les polices Google Fonts pour titres et textes -->
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Inter:400,700&display=swap" rel="stylesheet">
+</head>
+
+<body> <!-- Commencer le contenu visible -->
+
+  <!-- Créer l'en-tête principal avec navigation -->
+  <header>
+    <div class="header-flex"> <!-- Aligner logo, menu et bouton en flexbox -->
+
+      <div class="logo"> <!-- Encadrer le logo -->
+        <img src="image/logo.jpg" alt="Logo RunSync" class="logo-img"> <!-- Afficher le logo du site -->
+      </div>
+
+      <nav> <!-- Définir le menu de navigation principal -->
+        <ul>
+          <!-- Lister les liens de navigation du site (Accueil, Produit, etc.) -->
+          <li><a href="index.html" class="tooltip-link" data-tooltip="Retour à la page d’accueil !">Accueil</a></li>
+          <li><a href="produit.html" class="tooltip-link" data-tooltip="Découvrez nos semelles innovantes !">Produit</a>
+          </li>
+          <li><a href="equipe.html" class="tooltip-link" data-tooltip="Vous êtes entre de bonnes mains !">Équipe</a>
+          </li>
+          <li><a href="contact.html" class="tooltip-link"
+              data-tooltip="Entrez en contact avec notre équipe !">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="contact.html" class="btn-main">Essayez
+        RunSync</a><!-- Ajouter un bouton d'appel à l'action principal -->
+
+    </div>
+  </header>
+
+  <!-- Section bandeau hero de la page équipe -->
+  <section class="hero team-hero">
+    <div class="container"> <!-- Centrer et limiter la largeur -->
+      <h1>L’équipe RunSync</h1> <!-- Afficher le titre principal -->
+      <h2 class="section-subtitle">Les passionnés derrière l’innovation</h2> <!-- Afficher le sous-titre -->
+    </div>
+  </section>
+
+  <!-- Section d’introduction de l’équipe -->
+  <section class="equipe-intro">
+    <div class="container"> <!-- Centrer et limiter la largeur -->
+      <p class="equipe-intro-txt">
+        Vous êtes entre de bonnes mains ! Notre équipe de fondateurs détient une expertise unique alliant sport, haute technologie et expérience utilisateur.<br>
+        <strong>Découvrez les visages à l’origine de RunSync.</strong>
+      </p> <!-- Présenter l’introduction avec mise en valeur -->
+    </div>
+  </section>
+
+  <!-- Section grille en 3 colonnes des portraits -->
+  <section class="team-grid-section">
+    <div class="container team-grid"> <!-- Conteneur en grille flex -->
+
+      <!-- Carte du membre Jeanne -->
+      <div class="team-card"> <!-- Carte individuelle pour un membre -->
+        <div class="team-img-bg team-bg-bleu"> <!-- Arrière-plan stylisé bleu nuit -->
+          <img src="image/Jeannecartoon.png" alt="Jeanne – Directrice Générale" class="team-img"> <!-- Photo portrait -->
+        </div>
+        <div class="team-info"> <!-- Informations du membre -->
+          <h3> <!-- Nom + fonction -->
+            Jeanne
+            <br />
+            <span class="team-job">Directrice Générale</span>
+          </h3>
+          <p>Ancienne athlète, ingénieure biomédicale, Jeanne mène la vision RunSync, combinant passion pour la performance et innovation technologique.</p>
+        </div>
+      </div>
+
+      <!-- Carte du membre Indiana -->
+      <div class="team-card"> <!-- Carte individuelle -->
+        <div class="team-img-bg team-bg-electrique"> <!-- Arrière-plan bleu électrique -->
+          <img src="image/Indianacartoon.png" alt="Indiana – Directrice Technique" class="team-img"> <!-- Photo portrait -->
+        </div>
+        <div class="team-info">
+          <h3>
+            Indiana
+            <br/>
+            <span class="team-job">Directrice Technique</span>
+          </h3>
+          <p>Spécialiste IoT & sport, Indiana a conçu le prototype RunSync. Ingénieur·e créatif·ve et marathonien·ne, elle garantit la fiabilité du produit.</p>
+        </div>
+      </div>
+
+      <!-- Carte du membre Audrey -->
+      <div class="team-card"> <!-- Carte individuelle -->
+        <div class="team-img-bg team-bg-vert"> <!-- Arrière-plan vert vitalité -->
+          <img src="image/Audreycartoon.jpg" alt="Audrey – Directrice Marketing" class="team-img"> <!-- Photo portrait -->
+        </div>
+        <div class="team-info">
+          <h3>Audrey
+            <br />
+            <span class="team-job">Directrice Marketing</span>
+          </h3>
+          <p>Coach running et experte client, Audrey fait le lien entre la technologie et l’expérience coureur. Chaque mot, conseil ou interface de RunSync a sa touche.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Section des valeurs de l’équipe -->
+  <section class="equipe-valeurs">
+    <div class="container"> <!-- Centrer et limiter la largeur -->
+      <h2>Nos valeurs</h2> <!-- Titre de la section valeur -->
+      <ul class="valeurs-list"> <!-- Liste non ordonnée des valeurs -->
+        <li>Bienveillance</li>
+        <li>Innovation</li>
+        <li>Esprit d’équipe</li>
+        <li>Durabilité</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Pied de page -->
+  <footer>
+    <div> <!-- Centrer les éléments du footer -->
+        RunSync © 2025 – Innovons ensemble pour chaque foulée.
+    </div>
+    <!-- Afficher l'horloge numérique mise à jour par JS -->
+    <div id="horloge-footer">
+      <span id="clock"></span>
+    </div>
+  </footer>
+
+  <!-- Inclure le script principal -->
+  <script src="script.js"></script> <!-- Fichier JS pour interactions et animations -->
+</body>
+</html>

@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1F3A5F">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Audrey Brun">
+  <meta property="og:title" content="Réalisations – Audrey Brun, ingénieure pédagogique multimodale">
+  <meta property="og:description" content="Réalisations d’Audrey Brun, ingénieure pédagogique multimodale : structuration des parcours sur Moodle, parcours hybrides, coordination de formations, pilotage Qualiopi et développement de l’offre.">
+  <!-- Pour l’aperçu LinkedIn, ajouter l’URL absolue d’une image 1200 × 630 px une fois le site en ligne :
+       <meta property="og:image" content="https://VOTRE-DOMAINE/assets/img/apercu.jpg"> -->
+  <meta name="twitter:card" content="summary">
+  <title>Réalisations – Audrey Brun, ingénieure pédagogique multimodale</title>
+  <meta name="description" content="Réalisations d’Audrey Brun, ingénieure pédagogique multimodale : structuration des parcours sur Moodle, parcours hybrides, coordination de formations, pilotage Qualiopi et développement de l’offre.">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <style>
+    .case__proof { margin: 1.25rem 0 0; }
+    .case__proof img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid #DCE4EE; background: #fff; }
+    .case__proof--narrow img { max-width: 560px; margin-inline: auto; }
+    .case__proof figcaption { font-size: .9rem; margin-top: .5rem; color: #4B5563; }
+    .case__video { position: relative; aspect-ratio: 16 / 9; margin-top: 1.25rem; }
+    .case__video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: 12px; }
+    .case__links { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1rem; }
+    .annexes { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.25rem; }
+    .annexe { background: #fff; border: 1px solid #DCE4EE; border-radius: 14px; padding: 1.25rem; display: flex; flex-direction: column; gap: .5rem; }
+    .annexe__kicker { font-size: .8rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #1F7A8C; margin: 0; }
+    .annexe__title { font-size: 1.1rem; line-height: 1.3; margin: 0; color: #1F3A5F; }
+    .annexe__text { font-size: .95rem; margin: 0; color: #374151; }
+    .annexe .badges { margin-top: auto; }
+    .annexe__link { font-weight: 600; color: #1F3A5F; text-decoration: underline; text-underline-offset: 3px; }
+    .annexe__link:hover, .annexe__link:focus-visible { color: #1F7A8C; }
+    /* Autres projets : tuile pleine largeur des travaux de recherche, puces sur deux colonnes */
+    .annexe--wide { grid-column: 1 / -1; }
+    /* Tuile stage : logo de l’entreprise en haut à droite (dans le flux sur mobile) */
+    .annexe--stage { position: relative; }
+    .annexe__logo { position: absolute; top: 1.25rem; right: 1.25rem; height: 56px; width: auto; max-width: 150px; object-fit: contain; }
+    .annexe--stage .annexe__kicker, .annexe--stage .annexe__title { padding-right: 110px; }
+    .nowrap { white-space: nowrap; }
+    @media (max-width: 639px) { .annexe__logo { position: static; order: -1; align-self: flex-start; height: 44px; } .annexe--stage .annexe__kicker, .annexe--stage .annexe__title { padding-right: 0; } }
+    @media (min-width: 640px) { .annexes { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 960px) { .annexes { grid-template-columns: repeat(3, 1fr); } }
+    .research-list { margin: .25rem 0 0; }
+    .research-list li { break-inside: avoid; margin-bottom: .6rem; font-size: .95rem; color: #374151; }
+    .research-list strong { color: #1F3A5F; }
+    @media (min-width: 960px) { .research-list { columns: 2; column-gap: 2.5rem; } }
+    .visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+ 
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html" aria-label="Audrey Brun, retour à l’accueil">
+        <span class="brand__mark" aria-hidden="true">AB</span>
+        <span class="brand__name">Audrey Brun<span class="brand__role">Ingénierie pédagogique multimodale</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">Menu</button>
+      <nav class="nav" id="menu-principal" aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="demarche.html">Démarche</a></li>
+          <li><a href="realisations.html">Réalisations</a></li>
+          <li><a href="parcours.html">Parcours</a></li>
+          <li><a href="competences-outils.html">Compétences et outils</a></li>
+          <li><a href="formation.html">Formation</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a class="btn btn--primary" href="assets/docs/CV-Audrey-Brun.pdf" download>Télécharger le CV</a>
+      </nav>
+    </div>
+  </header>
+ 
+  <main id="contenu">
+    <section class="page-hero" aria-labelledby="titre-realisations-page">
+      <div class="container">
+        <h1 id="titre-realisations-page">Mes réalisations, preuves à l’appui</h1>
+        <p class="lede">Cinq missions de terrain, cinq projets universitaires : le contexte, les actions, le résultat.</p>
+        <nav class="subnav" aria-label="Sections de la page">
+          <a href="#stage">En ce moment</a>
+        <a href="#professionnelles">Sur le terrain</a>
+          <a href="#master">À l’université</a>
+          <a href="#autres-projets">Autres projets</a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="stage" aria-labelledby="titre-stage">
+      <div class="container">
+        <div class="section-intro"><h2 id="titre-stage">En ce moment</h2><p class="lede">Mon stage de validation du Master 2, au cœur du digital learning.</p></div>
+        <ul class="annexes">
+            <li class="annexe annexe--wide annexe--stage">
+              <img class="annexe__logo" src="assets/img/3Elogo.jpg" alt="" loading="lazy">
+              <p class="annexe__kicker">Stage de validation · Master 2 IPM · <span class="nowrap">septembre – décembre 2026</span></p>
+              <h3 class="annexe__title">Stage chez 3E Innovation</h3>
+              <p class="annexe__text">Une entreprise du Nord Franche-Comté spécialisée dans la digitalisation de la formation, l’ingénierie pédagogique et l’accessibilité numérique. J’y travaille aux côtés de Catherine Mougin, docteure et cheffe de projet digital learning, et de Ludovic Messinger, ingénieur multimédia et doctorant en scénarisation de formation en réalité virtuelle.</p>
+              <ul class="checklist research-list">
+                <li><strong>Capsule e-learning sur Storyline 360</strong> — contribution à toutes les étapes, du storytelling à la mise en production : construction des écrans, masques et déclencheurs.</li>
+                <li><strong>Audit Moodle</strong> — observation de la réalisation d’un audit de plateforme.</li>
+                <li><strong>Montée en compétences sur Storyline 360</strong> — formation approfondie prévue en décembre 2026.</li>
+              </ul>
+              <ul class="badges" aria-label="Compétences mobilisées"><li class="badge">Storyline 360</li><li class="badge">Storytelling</li><li class="badge">Masques et déclencheurs</li><li class="badge">Audit LMS</li><li class="badge">Moodle</li></ul>
+              <a class="annexe__link" href="https://3e-innovation.com/" target="_blank" rel="noopener">Découvrir 3E Innovation<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span> →</a>
+            </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="professionnelles" aria-labelledby="titre-pro">
+      <div class="container">
+        <div class="section-intro"><h2 id="titre-pro">Sur le terrain</h2><p class="lede">Missions menées chez Kisel Formation, à Belfort, auprès d’adultes en insertion, en reconversion ou en emploi.</p></div>
+        <div class="carousel" role="region" aria-roledescription="carrousel" aria-label="Réalisations professionnelles" data-noun="réalisation">
+          <div class="carousel__ui">
+            <nav aria-label="Réalisations professionnelles"><ol class="stepper stepper--numbers"><li><button type="button" aria-label="Aller à : Moodle" aria-current="step"><span class="stepper__n" aria-hidden="true">1</span><span class="stepper__l">Moodle</span></button></li><li><button type="button" aria-label="Aller à : Parcours hybrides"><span class="stepper__n" aria-hidden="true">2</span><span class="stepper__l">Parcours hybrides</span></button></li><li><button type="button" aria-label="Aller à : Coordination"><span class="stepper__n" aria-hidden="true">3</span><span class="stepper__l">Coordination</span></button></li><li><button type="button" aria-label="Aller à : Qualiopi"><span class="stepper__n" aria-hidden="true">4</span><span class="stepper__l">Qualiopi</span></button></li><li><button type="button" aria-label="Aller à : Offre de formation"><span class="stepper__n" aria-hidden="true">5</span><span class="stepper__l">Offre de formation</span></button></li></ol></nav>
+            <div class="progress" role="progressbar" aria-label="Progression" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1" aria-valuetext="Réalisation 1 sur 5"><div class="progress__fill"></div></div>
+          </div>
+          <ul class="brief" aria-label="Les 5 missions en bref">
+  <li><a href="#moodle"><span class="brief__n">1</span><strong>Structurer les parcours dans Moodle</strong><span class="brief__r">8 à 10 parcours par an, audit Qualiopi sans non-conformité</span></a></li>
+  <li><a href="#parcours-hybrides"><span class="brief__n">2</span><strong>Concevoir des parcours hybrides</strong><span class="brief__r">Salariés, demandeurs d’emploi, reconversions : un scénario adapté à chaque public</span></a></li>
+  <li><a href="#coordination"><span class="brief__n">3</span><strong>Piloter sessions et examens</strong><span class="brief__r">≈ 120 stagiaires par an, 85 % de réussite aux titres pro</span></a></li>
+  <li><a href="#qualiopi"><span class="brief__n">4</span><strong>Construire la démarche Qualiopi</strong><span class="brief__r">4 processus, 39 outils</span></a></li>
+  <li><a href="#offre-formation"><span class="brief__n">5</span><strong>Développer l’offre de formation</strong><span class="brief__r">Appels d’offres Région et Akto, dossiers de financement conformes</span></a></li>
+</ul>
+          <div class="carousel__track">
+            <article class="case" id="moodle" role="group" aria-roledescription="réalisation" aria-label="Réalisation 1 sur 5 : Structurer les parcours de formation dans Moodle" data-title="Structurer les parcours de formation dans Moodle">
+              <p class="case__kicker">Architecture pédagogique</p>
+              <h3>Structurer les parcours de formation dans Moodle</h3>
+              <p>8 à 10 parcours par an à organiser sur la plateforme : des titres professionnels, mais aussi des groupes à entrée cadencée à distance. L’enjeu : des parcours lisibles pour les apprenants, fidèles aux REAC et capables de soutenir la démarche Qualiopi.</p>
+              <h4>Ce que j’ai fait</h4>
+              <ul class="checklist"><li>Arborescence des parcours construite à partir des REAC : Gestionnaire comptable et fiscal, Gestionnaire de paie, Assistant ressources humaines, Assistant import-export, Négociateur technico-commercial</li><li>Parcours adaptés aux groupes à entrée cadencée, à distance : e-commerce et anglais professionnel</li><li>Paramétrage des cours au service de la progression : format de cours, achèvement d’activité, restrictions d’accès, groupes</li><li>Prise en compte de l’accessibilité dans l’organisation et la présentation des contenus</li><li>Moodle utilisé comme support de traçabilité Qualiopi : satisfaction, suivi des apprenants, progression pédagogique, contenus de cours</li></ul><div class="result"><span class="result__label">Résultat</span>Des parcours lisibles et alignés sur les référentiels, une traçabilité centralisée sur la plateforme, et un audit Qualiopi validé sans non-conformité.</div>
+              <ul class="badges" aria-label="Compétences mobilisées"><li class="badge">Moodle</li><li class="badge">Architecture de parcours</li><li class="badge">REAC</li><li class="badge">Entrées cadencées</li><li class="badge">Qualiopi</li><li class="badge">Accessibilité</li></ul>
+              <figure class="case__proof">
+                <img src="assets/img/Preuve_R1_parametre.jpg" width="2400" height="1350" loading="lazy" alt="Extrait annoté des paramètres d’un cours Moodle, avec quatre réglages mis en évidence et expliqués : 1, le format Tuiles et ses sous-tuiles, pour un parcours lisible d’un coup d’œil ; 2, la progression affichée en pourcentage dans chaque tuile, pour donner des repères à l’apprenant ; 3, le carnet de notes et les rapports d’activités visibles, pour favoriser son autonomie ; 4, le suivi de l’achèvement activé avec des conditions affichées, pour assurer la traçabilité Qualiopi.">
+                <figcaption>Des réglages choisis pour l’apprenant et pour la qualité : lisibilité, repères, autonomie et traçabilité.</figcaption>
+              </figure>
+            </article>
+            <article class="case" id="parcours-hybrides" role="group" aria-roledescription="réalisation" aria-label="Réalisation 2 sur 5 : Concevoir des parcours hybrides et multimodaux" data-title="Concevoir des parcours hybrides et multimodaux">
+              <p class="case__kicker">Ingénierie pédagogique</p>
+              <h3>Concevoir des parcours hybrides et multimodaux</h3>
+              <p>Salariés, demandeurs d’emploi, personnes en reconversion : des publics différents, des contraintes différentes, un même besoin de cohérence.</p>
+              <h4>Ce que j’ai fait</h4>
+              <ul class="checklist"><li>Analyse des besoins auprès des commanditaires et des apprenants</li><li>Scénarios hybrides : présentiel et distanciel, synchrone et asynchrone</li><li>Parcours individualisés et suivi en cours de session</li></ul><div class="result"><span class="result__label">Résultat</span>Des dispositifs adaptés aux publics et à leurs contraintes, sans perdre en cohérence pédagogique.<br>80 à 90 % de satisfaction en fin de formation et 80 % de retour à l’emploi en moyenne.</div>
+              <ul class="badges" aria-label="Compétences mobilisées"><li class="badge">Ingénierie de formation</li><li class="badge">Multimodalité</li><li class="badge">Accompagnement des adultes</li></ul>
+              <figure class="case__proof">
+                <img src="assets/img/Preuve_R_2.jpg" width="2400" height="1350" loading="lazy" alt="Mon modèle de scénario pédagogique : 19 rubriques réparties en 5 étapes – cadrer, viser, animer, médiatiser (modalité présentiel, distanciel ou hybride, synchrone ou asynchrone), évaluer – reliées par l’alignement entre objectifs, activités, modalités et évaluation.">
+                <figcaption>Le modèle de scénario que j’utilise pour concevoir chaque séquence d’un parcours hybride.</figcaption>
+              </figure>
+            </article>
+            <article class="case" id="coordination" role="group" aria-roledescription="réalisation" aria-label="Réalisation 3 sur 5 : Piloter sessions, intervenants, examens et recrutement" data-title="Piloter sessions, intervenants, examens et recrutement">
+              <p class="case__kicker">Coordination</p>
+              <h3>Piloter sessions, intervenants, examens et recrutement</h3>
+              <p>Plusieurs formations en parallèle, une équipe de formateurs, des contraintes de planning, de budget et de conformité.</p>
+              <h4>Ce que j’ai fait</h4>
+              <ul class="checklist"><li>Planification de 4 formations titres pro (commercial, comptabilité-gestion) et de 10 sessions courtes (anglais, e-commerce)</li><li>Examens : déclaration DREETS, jurys, aménagements pour le handicap, plateaux techniques</li><li>Recrutement d’environ 120 stagiaires par an (entretien et test TEDE) et des formateurs</li></ul><div class="result"><span class="result__label">Résultat</span>Sessions menées dans les temps, compétences des titres entièrement couvertes, examens conformes, 85 % de réussite en moyenne.</div>
+              <ul class="badges" aria-label="Compétences mobilisées"><li class="badge">Coordination de dispositifs</li><li class="badge">Planification</li><li class="badge">Recrutement</li><li class="badge">Titres professionnels</li></ul>
+              <figure class="case__proof">
+                <img src="assets/img/Preuve_R_3.Planning.jpg" width="2400" height="1350" loading="lazy" alt="Extrait annoté d’un planning de parcours de titres professionnels, avec quatre points mis en évidence : 1, des modules issus des référentiels, avec leur durée ; 2, des points de décision où la poursuite dépend de la capacité du stagiaire et de la validation du comité de pilotage ; 3, une montée en compétences de l’accueil et des travaux administratifs jusqu’à la comptabilité et la paie ; 4, plusieurs parcours planifiés et suivis en parallèle, décalés dans le temps.">
+                <figcaption>Un pilotage par étapes : modules des titres, décisions du comité de pilotage et parcours menés en parallèle.</figcaption>
+              </figure>
+            </article>
+            <article class="case" id="qualiopi" role="group" aria-roledescription="réalisation" aria-label="Réalisation 4 sur 5 : Construire et piloter la démarche qualité Qualiopi" data-title="Construire et piloter la démarche qualité Qualiopi">
+              <p class="case__kicker">Qualité</p>
+              <h3>Construire et piloter la démarche qualité Qualiopi</h3>
+              <p>Construire la démarche qualité de la structure : des processus et des dispositifs structurés pour répondre aux critères du référentiel Qualiopi et aux besoins des publics accompagnés.</p>
+              <h4>Ce que j’ai fait</h4>
+              <ul class="checklist"><li>Construction des procédures qualité : accueil, conception, mise en œuvre, évaluation</li><li>Mise en place de la traçabilité documentaire et du suivi des indicateurs</li><li>Amélioration continue : retours des apprenants, analyse des résultats, ajustements</li></ul><div class="result"><span class="result__label">Résultat</span>Une démarche qualité structurée, partagée par l’équipe et nourrie par les retours des apprenants et les indicateurs de suivi, au service de la qualité des parcours et de l’expérience des apprenants.</div>
+              <ul class="badges" aria-label="Compétences mobilisées"><li class="badge">Qualiopi</li><li class="badge">Traçabilité</li><li class="badge">Amélioration continue</li></ul>
+              <figure class="case__proof">
+                <img src="assets/img/Preuve_R_4.Qualiopi.jpg" width="2400" height="1350" loading="lazy" alt="Deux extraits de ma cartographie des processus qualité. 1 : la fiche processus « Déroulement de la formation : séquences pédagogiques », avec sa finalité, les bénéficiaires et leurs attentes, et un mode opératoire où chaque étape précise les documents produits, qui agit et pour qui ; l’ensemble compte 4 processus, 21 étapes et 39 outils et documents. 2 : le tableau de correspondance entre les 4 processus et les critères du Référentiel national qualité, qui montre les indicateurs Qualiopi alimentés par chaque processus, soit 6 critères couverts sur 7.">
+                <figcaption>De la fiche processus au référentiel : chaque étape du parcours alimente des indicateurs Qualiopi identifiés.</figcaption>
+              </figure>
+            </article>
+            <article class="case" id="offre-formation" role="group" aria-roledescription="réalisation" aria-label="Réalisation 5 sur 5 : Développer l’offre : appels d’offres et fiches de formation" data-title="Développer l’offre : appels d’offres et fiches de formation">
+              <p class="case__kicker">Développement de l’offre</p>
+              <h3>Développer l’offre : appels d’offres et fiches de formation</h3>
+              <p>Répondre aux appels d’offres (Région, Akto) et créer des formations pour les entreprises et les salariés, au plus près des besoins du territoire.</p>
+              <h4>Ce que j’ai fait</h4>
+              <ul class="checklist"><li>Analyse des métiers en tension et des titres pro qui y répondent</li><li>Découpage de titres pro pour l’alternance et livret d’alternance</li><li>Fiches France Compétences et EDOF, dossiers Transition Pro</li></ul><div class="result"><span class="result__label">Résultat</span>Une offre alignée sur le territoire et des dossiers de financement conformes aux attendus des financeurs.</div>
+              <ul class="badges" aria-label="Compétences mobilisées"><li class="badge">Analyse des besoins</li><li class="badge">Alternance</li><li class="badge">Financement de la formation</li></ul>
+              <figure class="case__proof">
+                <img src="assets/img/Preuve_R_5.Offre.jpg" width="2400" height="1350" loading="lazy" alt="Extrait annoté de la fiche programme Kisel Formation « Créer son site et vendre par Internet », avec quatre zones mises en évidence : 1, un intitulé et une description qui situent les fonctions et métiers visés ; 2, des objectifs professionnels reliés à la certification ICDL ; 3, des objectifs pédagogiques formulés avec des verbes d’action ; 4, les durées et dates, pour l’information du public.">
+                <figcaption>Une fiche programme conçue pour être lisible, certifiante et conforme à l’information due au public.</figcaption>
+              </figure>
+            </article>
+          </div>
+          <div class="carousel__ui carousel__controls">
+            <button class="btn btn--secondary" type="button" data-prev disabled><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7"/></svg><span>&nbsp;Réalisation précédente</span></button>
+            <p class="carousel__status" aria-live="polite">Réalisation 1 sur 5 : Structurer les parcours de formation dans Moodle</p>
+            <button class="btn btn--primary" type="button" data-next><span>Réalisation suivante&nbsp;</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+ 
+    <section class="section" id="master" aria-labelledby="titre-master">
+      <div class="container">
+        <div class="section-intro"><h2 id="titre-master">À l’université</h2><p class="lede">Projets phares du Master 2 Ingénierie pédagogique multimodale, Université de Lille.</p></div>
+        <div class="carousel" role="region" aria-roledescription="carrousel" aria-label="Projets du Master 2 IPM" data-noun="projet">
+          <div class="carousel__ui">
+            <nav aria-label="Projets du Master 2"><ol class="stepper"><li><button type="button" aria-label="Aller à : Petites Patounes" aria-current="step"><span class="stepper__n" aria-hidden="true">1</span><span class="stepper__l">Petites Patounes</span></button></li><li><button type="button" aria-label="Aller à : Portrait IPM"><span class="stepper__n" aria-hidden="true">2</span><span class="stepper__l">Portrait IPM</span></button></li><li><button type="button" aria-label="Aller à : Accessibilité"><span class="stepper__n" aria-hidden="true">3</span><span class="stepper__l">Accessibilité</span></button></li><li><button type="button" aria-label="Aller à : Évaluation"><span class="stepper__n" aria-hidden="true">4</span><span class="stepper__l">Évaluation</span></button></li><li><button type="button" aria-label="Aller à : UX design"><span class="stepper__n" aria-hidden="true">5</span><span class="stepper__l">UX design</span></button></li></ol></nav>
+            <div class="progress" role="progressbar" aria-label="Progression" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1" aria-valuetext="Projet 1 sur 5"><div class="progress__fill"></div></div>
+          </div>
+                    <div class="carousel__track">
+            <article class="case" role="group" aria-roledescription="projet" aria-label="Projet 1 sur 5 : Scénariser un parcours de formation pour les bénévoles d’une association" data-title="Scénariser un parcours de formation pour les bénévoles d’une association">
+              <p class="case__kicker">Gestion de projet · En binôme avec Jeanne Fang</p>
+              <h3>Scénariser un parcours de formation pour les bénévoles d’une association</h3>
+              <p>Une association de protection animale, Les Petites Patounes, souhaite former ses bénévoles. En agence fictive (PédagoNova), nous avons conduit le projet avec le commanditaire, jusqu’à la plateforme Moodle.</p>
+              <h4>Ce que j’ai fait</h4>
+              <ul class="checklist"><li>Ateliers avec le commanditaire : recueil des besoins, présentation et ajustement de la macro-scénarisation</li><li>Parcours articulant présentiel, distanciel et terrain, avec une progression du général au particulier</li><li>Transfert des acquis : accompagnement par un référent et grille d’observation propre à chaque mission</li><li>Évaluation diagnostique, formative et en situation, bilan à quinze jours et formation complémentaire si besoin</li><li>Mise en œuvre du parcours sur Moodle</li></ul>
+              <ul class="badges" aria-label="Compétences mobilisées"><li class="badge">Ingénierie de formation</li><li class="badge">Gestion de projet</li><li class="badge">Relation commanditaire</li><li class="badge">Moodle</li><li class="badge">Évaluation</li></ul>
+              <div class="case__video"><iframe src="https://www.youtube-nocookie.com/embed/71CPVDU0ld0" title="Présentation de la plateforme Moodle du parcours des bénévoles Les Petites Patounes" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+            </article>
+            <article class="case" role="group" aria-roledescription="projet" aria-label="Projet 2 sur 5 : Portrait d’un ingénieur pédagogique multimodal" data-title="Portrait d’un ingénieur pédagogique multimodal">
+              <p class="case__kicker">Gestion de projet · Travail en binôme</p>
+              <h3>Portrait d’un ingénieur pédagogique multimodal</h3>
+              <p>Réaliser le portrait d’un ingénieur pédagogique multimodal en activité, puis le diffuser sous une forme interactive intégrée à Moodle.</p>
+              <h4>Ce que j’ai fait</h4>
+              <ul class="checklist"><li>Préparation et conduite de l’interview d’un professionnel en poste</li><li>Découpage de l’entretien en sections thématiques</li><li>Mise en page du portrait interactif sur Genially et intégration dans Moodle</li></ul>
+              <ul class="badges" aria-label="Compétences mobilisées"><li class="badge">Gestion de projet</li><li class="badge">Interview</li><li class="badge">Genially</li><li class="badge">Moodle</li></ul>
+              <div class="case__video"><iframe src="https://www.youtube-nocookie.com/embed/xecOEc5NHDc" title="Présentation du portrait d’un ingénieur pédagogique multimodal intégré à Moodle" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+            </article>
+            <article class="case" role="group" aria-roledescription="projet" aria-label="Projet 3 sur 5 : Un module interactif sur l’accessibilité numérique" data-title="Un module interactif sur l’accessibilité numérique">
+              <p class="case__kicker">Scénarisation et e-learning</p>
+              <h3>Un module interactif sur l’accessibilité numérique</h3>
+              <p>Sensibiliser les formateurs et les concepteurs de formations en ligne à l’accessibilité numérique, à travers un module interactif d’environ 30 minutes.</p>
+              <h4>Ce que j’ai fait</h4>
+              <ul class="checklist"><li>Scénarisation d’un module de sensibilisation dans Genially, avec un objectif clair : repérer les obstacles numériques et corriger un support pédagogique</li><li>Contenu structuré autour des principes d’accessibilité, des obstacles fréquents, des bonnes pratiques et de leur intégration dans Moodle</li><li>Activités variées : quiz, mise en situation de correction d’une ressource, exemples avant / après et autoévaluation</li><li>Accessibilité intégrée dès la conception : contrastes, textes alternatifs, navigation claire, structure lisible, alternatives aux contenus audiovisuels</li></ul>
+              <ul class="badges" aria-label="Compétences mobilisées"><li class="badge">Scénarisation</li><li class="badge">Accessibilité numérique</li><li class="badge">Genially</li></ul>
+              <div class="case__video"><iframe src="https://view.genially.com/693c4eeebfa6f8886e875a5d" title="Module interactif Genially sur l’accessibilité numérique" loading="lazy" allowfullscreen></iframe></div>
+              <details class="case__alt">
+                <summary>Lire le contenu du module en version texte</summary>
+                <p>Ce module d’environ 30 minutes sensibilise les formateurs et les concepteurs de formations en ligne à l’accessibilité numérique.</p>
+                <ul>
+                  <li><strong>Objectif :</strong> identifier les principaux obstacles numériques et appliquer des améliorations concrètes à un support pédagogique.</li>
+                  <li><strong>Contenu :</strong> principes d’accessibilité, obstacles fréquents, bonnes pratiques de conception et intégration dans un parcours Moodle.</li>
+                  <li><strong>Activités :</strong> quiz, mise en situation de correction d’une ressource, exemples avant / après et autoévaluation.</li>
+                  <li><strong>Choix d’accessibilité :</strong> contrastes suffisants, textes alternatifs, navigation claire, structure lisible et alternatives aux contenus audiovisuels.</li>
+                </ul>
+              </details>
+              <div class="case__links"><a class="btn btn--secondary" href="https://view.genially.com/693c4eeebfa6f8886e875a5d" target="_blank" rel="noopener">Ouvrir le module en plein écran<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span></a></div>
+            </article>
+            <article class="case" role="group" aria-roledescription="projet" aria-label="Projet 4 sur 5 : Construire un outil d’évaluation d’une formation en réalité virtuelle" data-title="Construire un outil d’évaluation d’une formation en réalité virtuelle">
+              <p class="case__kicker">Évaluation des dispositifs · Étude de cas</p>
+              <h3>Construire un outil d’évaluation d’une formation en réalité virtuelle</h3>
+              <p>Une formation au retrofit en réalité virtuelle, deux abandons sur six participants dès le deuxième jour, et des doutes sur la reprise des gestes sans casque. La demande : identifier des améliorations réalisables avant la deuxième session.</p>
+              <h4>Ce que j’ai fait</h4>
+              <ul class="checklist"><li>Formulation de la question évaluative et des objectifs de l’évaluation</li><li>Construction d’un référentiel de collecte : critères et indicateurs</li><li>Conception d’un questionnaire de retour d’expérience de 12 questions, avec questions-filtres et précautions éthiques</li><li>Grille d’entretien terrain pour croiser les points de vue, et analyse des limites des outils</li></ul>
+              <ul class="badges" aria-label="Compétences mobilisées"><li class="badge">Évaluation de dispositif</li><li class="badge">Conception de questionnaire</li><li class="badge">Critères et indicateurs</li><li class="badge">Amélioration continue</li></ul>
+              <figure class="case__proof">
+                <img src="assets/img/Preuve_U_evaluation.jpg" width="2400" height="1350" loading="lazy" alt="Trois extraits de mon étude de cas « Construire son outil de collecte » pour la formation retroVR. 1 : la couverture du dossier de 13 pages. 2 : le référentiel de collecte, un tableau qui relie six dimensions – activités suivies, préparation au travail sur véhicule, supports, continuité du parcours, retour en atelier, améliorations – à leur critère, leurs indicateurs et leur mode de collecte. 3 : le début du questionnaire « Votre retour sur retroVR », avec son message d’introduction et ses premières questions.">
+                <figcaption>De l’étude à l’outil : le référentiel de critères et d’indicateurs fonde chaque question du questionnaire.</figcaption>
+              </figure>
+              <div class="case__links"><a class="btn btn--primary" href="assets/docs/Construire-son-outil-Audrey-Brun.pdf" target="_blank" rel="noopener">Parcourir l’étude complète (PDF, 13 p.)<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span></a><a class="btn btn--secondary" href="assets/docs/Questionnaire-retroVR-Audrey-Brun.pdf" target="_blank" rel="noopener">Consulter le questionnaire (PDF, 2 p.)<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span></a></div>
+            </article>
+            <article class="case" role="group" aria-roledescription="projet" aria-label="Projet 5 sur 5 : Concevoir et évaluer une landing page de formation" data-title="Concevoir et évaluer une landing page de formation">
+              <p class="case__kicker">UX design et ergonomie · Groupe de trois</p>
+              <h3>Concevoir et évaluer une landing page de formation</h3>
+              <p>Une landing page pour promouvoir un BTS Professions immobilières en format hybride : de l’intention de design au prototype, puis à l’évaluation.</p>
+              <h4>Ce que j’ai fait</h4>
+              <ul class="checklist"><li>Moodboard sur Canva : palette et rôles des couleurs, typographies, appels à l’action, ton éditorial, pictogrammes</li><li>Zoning, wireframe puis prototype de la page sur Figma</li><li>Revue experte selon les critères de Bastien et Scapin et protocole de test utilisateur</li></ul>
+              <ul class="badges" aria-label="Compétences mobilisées"><li class="badge">UX design</li><li class="badge">Direction artistique</li><li class="badge">Figma</li><li class="badge">Canva</li><li class="badge">Ergonomie</li></ul>
+              <figure class="case__proof">
+                <img src="assets/img/Preuve_U_landing_page.jpg" width="2400" height="1350" loading="lazy" alt="Deux étapes de la conception de la landing page AB Learning pour un BTS Professions immobilières hybride. À gauche, le moodboard réalisé sur Canva : logo, accroche, boutons d’appel à l’action, mots-clés du ton éditorial, typographies Poppins et Source Sans 3, pictogrammes, photos et palette de cinq couleurs associées chacune à une valeur. À droite, un extrait du wireframe réalisé sur Figma : en-tête avec appel à l’action, bénéfices, programme en bref, chiffres clés, témoignages et formulaire de contact.">
+                <figcaption>De l’intention de design à la structure : le moodboard guide les choix visuels, le wireframe organise l’information.</figcaption>
+              </figure>
+              <div class="case__links"><a class="btn btn--primary" href="https://www.figma.com/design/ZuN8Ux1L00TWZ1ZsJB7UB3/Brun_Audrey_Wireframe_desktop?node-id=0-1" target="_blank" rel="noopener">Explorer la maquette complète sur Figma<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span></a><a class="btn btn--secondary" href="https://canva.link/so5mbdbflkzfwyw" target="_blank" rel="noopener">Découvrir le moodboard en grand format<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span></a></div>
+            </article>
+          </div>
+          <div class="carousel__ui carousel__controls">
+            <button class="btn btn--secondary" type="button" data-prev disabled><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7"/></svg><span>&nbsp;Projet précédent</span></button>
+            <p class="carousel__status" aria-live="polite">Projet 1 sur 5 : Scénariser un parcours de formation pour les bénévoles d’une association</p>
+            <button class="btn btn--primary" type="button" data-next><span>Projet suivant&nbsp;</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+ 
+    <section class="section section--alt" id="autres-projets" aria-labelledby="titre-autres">
+      <div class="container">
+        <div class="section-intro"><h2 id="titre-autres">Autres projets</h2><p class="lede">Des réalisations numériques, en complément.</p></div>
+        <ul class="annexes">
+            <li class="annexe">
+              <p class="annexe__kicker">Programmation web</p>
+              <h3 class="annexe__title">RunSync, site vitrine d’un produit fictif</h3>
+              <p class="annexe__text">Un site de quatre pages en HTML, CSS et JavaScript, sans framework, avec simulateur de foulée et carrousel d’images.</p>
+              <ul class="badges" aria-label="Compétences mobilisées"><li class="badge">HTML</li><li class="badge">CSS</li><li class="badge">JavaScript</li></ul>
+              <a class="annexe__link" href="https://audreybrun-bit.github.io/Projet_RunSync/" target="_blank" rel="noopener">Visiter le site<span class="visually-hidden"> : RunSync, site vitrine d’un produit fictif (s’ouvre dans un nouvel onglet)</span> →</a>
+            </li>
+            <li class="annexe">
+              <p class="annexe__kicker">Anglais professionnel</p>
+              <h3 class="annexe__title">Un glossaire collaboratif en anglais</h3>
+              <p class="annexe__text">Un glossaire numérique spécialisé, co-rédigé et relu entre pairs, présenté en vidéo.</p>
+              <ul class="badges" aria-label="Compétences mobilisées"><li class="badge">Anglais</li><li class="badge">Travail collaboratif</li></ul>
+              <a class="annexe__link" href="https://audreybrun-bit.github.io/glossaire/" target="_blank" rel="noopener">Voir l’étude de cas<span class="visually-hidden"> : Un glossaire collaboratif en anglais (s’ouvre dans un nouvel onglet)</span> →</a>
+            </li>
+            <li class="annexe">
+              <p class="annexe__kicker">Documentation web</p>
+              <h3 class="annexe__title">Une documentation responsive avec MkDocs</h3>
+              <p class="annexe__text">Un site de documentation généré avec MkDocs et publié automatiquement en ligne.</p>
+              <ul class="badges" aria-label="Compétences mobilisées"><li class="badge">MkDocs</li><li class="badge">Markdown</li><li class="badge">Responsive</li></ul>
+              <a class="annexe__link" href="https://audreybrun-bit.github.io/tp-mkdocs-responsive-design/" target="_blank" rel="noopener">Visiter le site<span class="visually-hidden"> : Une documentation responsive avec MkDocs (s’ouvre dans un nouvel onglet)</span> →</a>
+            </li>
+        </ul>
+      </div>
+    </section>
+ 
+    <section class="section cta-band" aria-label="Pour aller plus loin">
+      <div class="container">
+        <h2>Pour aller plus loin</h2>
+        <p class="lede" style="margin-inline:auto">Les compétences derrière les missions.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="competences-outils.html">Voir mes compétences et outils</a><a class="btn btn--secondary" href="assets/docs/CV-Audrey-Brun.pdf" download>Télécharger le CV</a></div>
+      </div>
+    </section>
+  </main>
+ 
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div>
+        <p class="site-footer__name">Audrey Brun</p>
+        <p>Portfolio professionnel dédié à l’ingénierie pédagogique multimodale, à la coordination et à la qualité des dispositifs de formation.</p>
+      </div>
+      <nav aria-label="Coordonnées">
+        <ul>
+          <li><a href="mailto:audrey.brun@outlook.com">audrey.brun@outlook.com</a></li>
+          <li><a href="tel:+33695683079">06 95 68 30 79</a></li>
+          <li><a href="https://www.linkedin.com/in/audrey-brun-ipm">LinkedIn</a></li>
+        </ul>
+      </nav>
+      <div><a href="#contenu">Retour en haut de page</a><p style="margin-top:.5rem">Alsace et Franche-Comté</p></div>
+      <small style="grid-column:1/-1">© 2026 Audrey Brun</small>
+    </div>
+  </footer>
+  <script src="assets/js/nav.js"></script>
+  <script src="assets/js/effects.js"></script>
+  <script src="assets/js/carousel.js"></script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+</html>
+ 

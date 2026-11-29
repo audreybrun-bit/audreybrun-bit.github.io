@@ -1,0 +1,20 @@
+/* tokens.css : seul fichier à modifier pour changer palette, police ou espacements */
+:root{
+  /* Couleurs (ratios WCAG calculés sur fond blanc ou sur fond bleu nuit) */
+  --c-primary:#1F3A5F; --c-primary-dark:#142A47; --c-primary-soft:#E8EEF6;
+  --c-secondary:#256D74;            /* 6:1 sur blanc : liens et accents */
+  --c-accent:#C8792B;               /* décoratif uniquement */
+  --c-bg:#FFFFFF; --c-bg-alt:#F3F6FA; --c-border:#D5DCE6;
+  --c-text:#1B2230; --c-muted:#556070;
+  --c-success:#2E7D4F; --c-warning:#B54708;
+  /* Couleurs réservées aux fonds sombres */
+  --c-on-dark:#FFFFFF; --c-on-dark-muted:#D5DFEC; --c-teal-light:#9ADBDD; --c-ocre-light:#F2B15E;
+  /* Typographie : une seule famille, variable en graisse */
+  --f-main:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --fs-h1:clamp(2.25rem,4.5vw + .75rem,3.5rem); --fs-h2:clamp(1.625rem,2vw + 1rem,2.25rem);
+  --fs-h3:1.25rem; --fs-body:1.0625rem; --fs-small:.875rem;
+  /* Espacements (base 8 px) */
+  --s1:.5rem; --s2:1rem; --s3:1.5rem; --s4:2rem; --s6:3rem; --s8:4rem; --s12:6rem;
+  --radius:10px; --radius-sm:6px; --container:1120px; --measure:68ch; --header-h:72px;
+  --focus:0 0 0 3px #fff,0 0 0 6px var(--c-secondary);
+}

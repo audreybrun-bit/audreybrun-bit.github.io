@@ -1,377 +1,202 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Audrey Brun – Portfolio</title>
-  <meta name="description" content="Portfolio d'Audrey Brun, ingénieure pédagogique : projets de documentation, glossaire collaboratif et sites web.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1F3A5F">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Audrey Brun">
+  <meta property="og:title" content="Audrey Brun – Ingénieure pédagogique multimodale | Cheffe de projet e-learning">
+  <meta property="og:description" content="Audrey Brun, ingénieure pédagogique multimodale : cheffe de projet e-learning, conceptrice pédagogique multimédia, digital learning manager, responsable de formation. Disponible en CDI à partir du 1er janvier 2027.">
+  <meta property="og:url" content="https://audreybrun-bit.github.io/">
+  <meta property="og:image" content="https://audreybrun-bit.github.io/assets/img/apercu-partage.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Audrey Brun, ingénieure pédagogique multimodale, disponible en CDI en janvier 2027">
+  <!-- À faire une fois le site en ligne : remplacer TON-ADRESSE (2 fois ci-dessus) par l’adresse du site. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Audrey Brun – Ingénieure pédagogique multimodale | Cheffe de projet e-learning</title>
+  <meta name="description" content="Audrey Brun, ingénieure pédagogique multimodale : cheffe de projet e-learning, conceptrice pédagogique multimédia, digital learning manager, responsable de formation. Disponible en CDI à partir du 1er janvier 2027.">
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg: #faf6f0;
-      --ink: #1c1917;
-      --muted: #57534e;
-      --line: #e7e0d6;
-      --card: #ffffff;
-      --accent: #c2410c;
-      --accent-soft: #fde7d9;
-      --violet: #5b21b6;
-      --radius: 18px;
-    }
-
-    * { box-sizing: border-box; }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      margin: 0;
-      font-family: "Inter", system-ui, Arial, sans-serif;
-      font-size: 18px;
-      line-height: 1.6;
-      color: var(--ink);
-      background: var(--bg);
-      min-height: 100vh;
-      overflow-x: hidden;
-    }
-
-    /* Taches de couleur floues en arrière-plan */
-    body::before,
-    body::after {
-      content: "";
-      position: fixed;
-      z-index: -1;
-      border-radius: 50%;
-      filter: blur(80px);
-      opacity: 0.45;
-      pointer-events: none;
-    }
-    body::before {
-      width: 520px; height: 520px;
-      top: -160px; right: -140px;
-      background: #fdba74;
-    }
-    body::after {
-      width: 460px; height: 460px;
-      bottom: -180px; left: -160px;
-      background: #c4b5fd;
-    }
-
-    .page {
-      max-width: 980px;
-      margin: 0 auto;
-      padding: 32px 24px 64px;
-    }
-
-    /* Barre du haut */
-    .topbar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
-    .logo {
-      font-family: "Fraunces", Georgia, serif;
-      font-weight: 600;
-      font-size: 1.25rem;
-      color: var(--ink);
-      text-decoration: none;
-      letter-spacing: -0.02em;
-    }
-    .statut {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 6px 14px;
-      border: 1px solid var(--line);
-      border-radius: 999px;
-      background: rgba(255,255,255,0.6);
-    }
-    .statut::before {
-      content: "";
-      width: 8px; height: 8px;
-      border-radius: 50%;
-      background: #16a34a;
-      box-shadow: 0 0 0 4px rgba(22,163,74,0.18);
-    }
-
-    /* En-tête principal */
-    .hero {
-      padding: 96px 0 72px;
-    }
-    .eyebrow {
-      display: inline-block;
-      font-size: 0.85rem;
-      font-weight: 600;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin: 0 0 18px;
-    }
-    h1 {
-      font-family: "Fraunces", Georgia, serif;
-      font-weight: 400;
-      font-size: clamp(3rem, 9vw, 6rem);
-      line-height: 0.98;
-      letter-spacing: -0.035em;
-      margin: 0;
-    }
-    h1 em {
-      font-style: italic;
-      color: var(--violet);
-    }
-    .sous-titre {
-      max-width: 34ch;
-      font-size: clamp(1.15rem, 2.2vw, 1.4rem);
-      color: var(--muted);
-      margin: 28px 0 0;
-    }
-
-    /* Section projets */
-    .section-titre {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 16px;
-      border-bottom: 1px solid var(--line);
-      padding-bottom: 14px;
-      margin-bottom: 28px;
-    }
-    h2 {
-      font-family: "Fraunces", Georgia, serif;
-      font-weight: 600;
-      font-size: 1.9rem;
-      letter-spacing: -0.02em;
-      margin: 0;
-    }
-    .compteur {
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
-
-    .projets {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
-      gap: 20px;
-    }
-
-    .carte {
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      height: 100%;
-      padding: 28px 26px 24px;
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      box-shadow: 0 1px 2px rgba(28,25,23,0.04);
-      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-      animation: apparition 0.6s ease both;
-    }
-    .projets li:nth-child(2) .carte { animation-delay: 0.08s; }
-    .projets li:nth-child(3) .carte { animation-delay: 0.16s; }
-
-    .carte:hover,
-    .carte:focus-within {
-      transform: translateY(-6px);
-      border-color: #fdba74;
-      box-shadow: 0 18px 40px -18px rgba(194,65,12,0.35);
-    }
-
-    .numero {
-      font-family: "Fraunces", Georgia, serif;
-      font-size: 0.95rem;
-      color: var(--accent);
-      margin-bottom: 18px;
-    }
-
-    .carte h3 {
-      font-family: "Fraunces", Georgia, serif;
-      font-weight: 600;
-      font-size: 1.35rem;
-      line-height: 1.25;
-      letter-spacing: -0.01em;
-      margin: 0 0 10px;
-    }
-
-    /* Le lien couvre toute la carte */
-    .carte a {
-      color: var(--ink);
-      text-decoration: none;
-    }
-    .carte a::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      border-radius: var(--radius);
-    }
-    .carte a:focus { outline: none; }
-    .carte a:focus-visible::after {
-      outline: 3px solid #93c5fd;
-      outline-offset: 3px;
-    }
-
-    .detail {
-      color: var(--muted);
-      font-size: 0.95rem;
-      margin: 0 0 22px;
-    }
-
-    .bas-carte {
-      margin-top: auto;
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 12px;
-    }
-    .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
-    .tag {
-      font-size: 0.78rem;
-      font-weight: 500;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: var(--accent-soft);
-      color: #9a3412;
-    }
-    .fleche {
-      flex-shrink: 0;
-      display: grid;
-      place-items: center;
-      width: 40px; height: 40px;
-      border-radius: 50%;
-      background: var(--ink);
-      color: #fff;
-      transition: transform 0.25s ease, background 0.25s ease;
-    }
-    .carte:hover .fleche,
-    .carte:focus-within .fleche {
-      transform: rotate(-45deg);
-      background: var(--accent);
-    }
-
-    footer {
-      margin-top: 96px;
-      padding-top: 24px;
-      border-top: 1px solid var(--line);
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 12px;
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
-    footer a {
-      color: var(--ink);
-      font-weight: 500;
-    }
-    footer a:focus-visible {
-      outline: 3px solid #93c5fd;
-      outline-offset: 2px;
-    }
-
-    @keyframes apparition {
-      from { opacity: 0; transform: translateY(16px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
-
-    /* Respect des préférences d'animation réduite */
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        animation: none !important;
-        transition: none !important;
-        scroll-behavior: auto !important;
-      }
-    }
-
-    @media (max-width: 600px) {
-      .hero { padding: 64px 0 48px; }
-      .statut { display: none; }
-    }
-  </style>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
 </head>
 <body>
-  <div class="page">
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
 
-    <header class="topbar">
-      <a class="logo" href="./">Audrey Brun</a>
-      <span class="statut">Portfolio en construction</span>
-    </header>
-
-    <main>
-      <section class="hero">
-        <p class="eyebrow">Ingénieure pédagogique</p>
-        <h1>Concevoir pour <em>apprendre</em>.</h1>
-        <p class="sous-titre">Je conçois des dispositifs, des ressources et des sites pensés pour celles et ceux qui les utilisent.</p>
-      </section>
-
-      <section aria-labelledby="titre-realisations">
-        <div class="section-titre">
-          <h2 id="titre-realisations">Mes réalisations</h2>
-          <span class="compteur">3 projets</span>
-        </div>
-
-        <ul class="projets">
-          <li>
-            <article class="carte">
-              <span class="numero" aria-hidden="true">01</span>
-              <h3><a href="https://audreybrun-bit.github.io/tp-mkdocs-responsive-design/" target="_blank" rel="noopener">TP MkDocs – Documentation responsive<span class="visually-hidden"> (nouvel onglet)</span></a></h3>
-              <p class="detail">Projet de groupe – Master 2 IPM, Université de Lille</p>
-              <div class="bas-carte">
-                <div class="tags"><span class="tag">MkDocs</span><span class="tag">Documentation</span></div>
-                <span class="fleche" aria-hidden="true">→</span>
-              </div>
-            </article>
-          </li>
-          <li>
-            <article class="carte">
-              <span class="numero" aria-hidden="true">02</span>
-              <h3><a href="glossaire/">Glossaire collaboratif – étude de cas</a></h3>
-              <p class="detail">Projet de groupe – Master 2 IPM, Université de Lille</p>
-              <div class="bas-carte">
-                <div class="tags"><span class="tag">Étude de cas</span><span class="tag">Collaboratif</span></div>
-                <span class="fleche" aria-hidden="true">→</span>
-              </div>
-            </article>
-          </li>
-          <li>
-            <article class="carte">
-              <span class="numero" aria-hidden="true">03</span>
-              <h3><a href="Projet_RunSync/" target="_blank" rel="noopener">RunSync – Site vitrine de semelles connectées<span class="visually-hidden"> (nouvel onglet)</span></a></h3>
-              <p class="detail">Projet de groupe – site web HTML, CSS et JavaScript</p>
-              <div class="bas-carte">
-                <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></div>
-                <span class="fleche" aria-hidden="true">→</span>
-              </div>
-            </article>
-          </li>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html" aria-label="Audrey Brun, retour à l’accueil">
+        <span class="brand__mark" aria-hidden="true">AB</span>
+        <span class="brand__name">Audrey Brun<span class="brand__role">Ingénierie pédagogique multimodale</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">Menu</button>
+      <nav class="nav" id="menu-principal" aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="demarche.html">Démarche</a></li>
+          <li><a href="realisations.html">Réalisations</a></li>
+          <li><a href="parcours.html">Parcours</a></li>
+          <li><a href="competences-outils.html">Compétences et outils</a></li>
+          <li><a href="formation.html">Formation</a></li>
+          <li><a href="contact.html">Contact</a></li>
         </ul>
-      </section>
-    </main>
+        <a class="btn btn--primary" href="assets/docs/CV-Audrey-Brun.pdf" download>Télécharger le CV</a>
+      </nav>
+    </div>
+  </header>
 
-    <footer>
-      <span>© 2026 Audrey Brun</span>
-      <a href="https://github.com/audreybrun-bit" target="_blank" rel="noopener">GitHub</a>
-    </footer>
+  <main id="contenu">
+    <section class="hero" aria-labelledby="titre-accueil">
+      <svg class="hero__path" viewBox="0 0 640 420" fill="none" aria-hidden="true" focusable="false">
+        <path class="trace" pathLength="1" d="M10 390 C150 390 110 250 250 250 S420 120 630 40" stroke="#9ADBDD" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="10" cy="390" r="9" fill="#9ADBDD"/><circle cx="250" cy="250" r="9" fill="#9ADBDD"/>
+        <circle cx="430" cy="150" r="9" fill="#F2B15E"/><circle cx="630" cy="40" r="9" fill="#F2B15E"/>
+      </svg>
+      <div class="container hero__grid">
+        <div>
+          <p class="hero__availability">Disponible en CDI à partir du 1er janvier 2027 · Alsace et Franche-Comté</p>
+          <h1 id="titre-accueil">Ingénieure pédagogique multimodale</h1>
+          <p class="hero__subtitle">Conception, coordination et qualité de dispositifs de formation pour adultes.</p>
+          <p>Je conçois des formations hybrides accessibles et je les accompagne jusqu’à leur mise en œuvre et leur amélioration continue, parce qu’un parcours bien conçu ne prend tout son sens que lorsqu’il est réellement suivi et utile aux apprenants.</p>
+          <p class="hero__targets"><strong>Postes visés :</strong> cheffe de projet e-learning, conceptrice pédagogique multimédia, digital learning manager, responsable de formation.</p>
+          <div class="btn-row">
+            <a class="btn btn--accent" href="realisations.html">Découvrir mes réalisations</a>
+            <a class="btn btn--ghost" href="parcours.html">Explorer mon parcours</a>
+          </div>
+        </div>
+        <div class="hero__side">
+          <div class="portrait-frame">
+            <!-- Remplacer le bloc .portrait--slot par :
+                 <img class="portrait" src="assets/img/portrait.jpg" alt="Portrait d’Audrey Brun" width="360" height="450"> -->
+            <img class="portrait" src="assets/img/portrait.jpg" alt="Portrait d’Audrey Brun" width="720" height="900">
+          </div>
+        </div>
+      </div>
+    </section>
 
-  </div>
+    <section class="stats" aria-labelledby="titre-reperes-chiffres">
+      <div class="container">
+        <h2 id="titre-reperes-chiffres">Repères chiffrés</h2><p class="lede">Des faits plutôt que des adjectifs.</p>
+        <ul class="stats__list">
+          <li><span class="stat__n">9 ans</span><span class="stat__l">d’expérience dans la formation professionnelle</span></li>
+          <li><span class="stat__n">≈ 120</span><span class="stat__l">apprenants accompagnés chaque année</span></li>
+          <li><span class="stat__n">8 à 10</span><span class="stat__l">parcours Moodle structurés et paramétrés par an</span></li>
+          <li><span class="stat__n">100 % Qualiopi</span><span class="stat__l">des processus qualité solides, construits et mis en œuvre au quotidien</span></li>
+        </ul>
+        <p class="stats__note">Chiffres issus de mon activité chez Kisel Formation, à Belfort.</p>
+      </div>
+    </section>
 
-  <style>
-    .visually-hidden {
-      position: absolute !important;
-      width: 1px; height: 1px;
-      padding: 0; margin: -1px;
-      overflow: hidden; clip: rect(0 0 0 0);
-      white-space: nowrap; border: 0;
-    }
-  </style>
+    <section class="section" aria-labelledby="titre-methode">
+      <div class="container">
+        <div class="section-intro"><h2 id="titre-methode">Ma méthode en trois verbes</h2><p class="lede">Du besoin du terrain au dispositif qui tourne.</p></div>
+        <div class="grid grid--3">
+          <article class="card card--teal"><h3>Analyser</h3><p>Qui apprend, avec quelles contraintes, pour quoi faire ? On pose la question avant de choisir l’outil.</p></article>
+          <article class="card card--navy"><h3>Concevoir</h3><p>Des parcours multimodaux, adaptés aux objectifs, aux adultes et à leurs usages.</p></article>
+          <article class="card card--ocre"><h3>Coordonner</h3><p>Ressources, intervenants, planning, LMS et qualité : tout le monde sait où il va.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="titre-realisations">
+      <div class="container">
+        <div class="section-intro"><h2 id="titre-realisations">Deux réalisations pour commencer</h2><p class="lede">Les études de cas, version express.</p></div>
+        <div class="grid grid--2">
+          <article class="card card--navy">
+            <img class="card__thumb" src="assets/img/Preuve_R1_parametre.jpg" alt="" width="2400" height="1350" loading="lazy">
+            <h3>Structurer les parcours de formation dans Moodle</h3>
+            <p>D’une offre surtout en présentiel à des parcours appuyés sur un LMS, en partant des référentiels des titres professionnels.
+            </p>
+            <ul class="badges" aria-label="Compétences mobilisées"><li class="badge">Moodle</li><li class="badge">Multimodalité</li><li class="badge">Médiatisation</li></ul>
+            <a class="btn btn--secondary" href="realisations.html#moodle">Lire l’étude de cas<span class="visually-hidden"> : digitalisation sur Moodle</span></a>
+          </article>
+          <article class="card card--teal">
+            <img class="card__thumb" src="assets/img/Preuve_R_4.Qualiopi.jpg" alt="" width="2400" height="1350" loading="lazy">
+            <h3>Construire et piloter la démarche qualité Qualiopi</h3>
+            <p>Construire la démarche qualité de la structure : des processus clairs, une traçabilité documentaire et une amélioration continue, au service des parcours et de l’expérience des apprenants.</p>
+            <ul class="badges" aria-label="Compétences mobilisées"><li class="badge">Qualiopi</li><li class="badge">Traçabilité</li><li class="badge">Amélioration continue</li></ul>
+            <a class="btn btn--secondary" href="realisations.html#qualiopi">Lire l’étude de cas<span class="visually-hidden"> : construction et pilotage de la démarche qualité Qualiopi</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-band" aria-label="Citation et contact">
+      <div class="container">
+        <figure class="quote">
+          <blockquote><p>On apprend toujours seul mais jamais sans les autres.</p></blockquote>
+          <figcaption><cite><a href="https://pedagogie.ac-lille.fr/emcc/?p=1382" target="_blank" rel="noopener noreferrer">Philippe Carré<span class="visually-hidden"> (conférence, s’ouvre dans un nouvel onglet)</span></a></cite></figcaption>
+        </figure>
+        <h2>Parlons formation</h2>
+        <p class="lede" style="margin-inline:auto">Le café est virtuel, l’enthousiasme est réel.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="contact.html">Me contacter</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div>
+        <p class="site-footer__name">Audrey Brun</p>
+        <p>Portfolio professionnel dédié à l’ingénierie pédagogique multimodale, à la coordination et à la qualité des dispositifs de formation.</p>
+      </div>
+      <nav aria-label="Coordonnées">
+        <ul>
+          <li><a href="mailto:audrey.brun@outlook.com">audrey.brun@outlook.com</a></li>
+          <li><a href="tel:+33695683079">06 95 68 30 79</a></li>
+          <li><a href="https://www.linkedin.com/in/audrey-brun-ipm">LinkedIn</a></li>
+        </ul>
+      </nav>
+      <div><a href="#contenu">Retour en haut de page</a><p style="margin-top:.5rem">Alsace et Franche-Comté</p></div>
+      <small style="grid-column:1/-1">© 2026 Audrey Brun</small>
+    </div>
+  </footer>
+  <script src="assets/js/nav.js"></script>
+  <script src="assets/js/effects.js"></script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
 </body>
 </html>

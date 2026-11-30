@@ -332,3 +332,4 @@
 @media (min-width:1120px){.brief{grid-template-columns:repeat(5,1fr)}.brief a{grid-template-columns:1fr}.brief__n{grid-row:auto;margin-bottom:.25rem}}
 /* Accueil : vignette en haut des cartes de réalisation */
 .card__thumb{display:block;width:calc(100% + 2*var(--s3));max-width:none;margin:calc(-1*var(--s3)) calc(-1*var(--s3)) var(--s1);aspect-ratio:16/9;object-fit:cover;object-position:top left;border-bottom:1px solid var(--c-border);border-radius:calc(var(--radius) - 5px) calc(var(--radius) - 5px) 0 0;background:var(--c-bg-alt)}
+.quote blockquote p{font-style:italic}

@@ -53,6 +53,30 @@
     .research-list strong { color: #1F3A5F; }
     @media (min-width: 960px) { .research-list { columns: 2; column-gap: 2.5rem; } }
     .visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    /* Encarts de mission utilisés comme navigation du carrousel */
+    .stepper.stepper--cards{grid-auto-flow:row;grid-template-columns:1fr;gap:var(--s1);margin-bottom:var(--s2)}
+    @media (min-width:640px){.stepper.stepper--cards{grid-template-columns:repeat(2,1fr)}}
+    @media (min-width:1120px){.stepper.stepper--cards{grid-template-columns:repeat(5,1fr)}}
+    .stepper.stepper--cards button{height:100%;min-height:0;display:grid;grid-template-columns:auto 1fr;column-gap:var(--s1);row-gap:.2rem;align-content:start;justify-items:start;text-align:left;padding:var(--s2);font:inherit;color:var(--c-text);background:var(--c-bg);border:1px solid var(--c-border);border-left:4px solid var(--c-secondary);border-radius:var(--radius);cursor:pointer;transition:background-color .2s ease,border-color .2s ease,box-shadow .2s ease}
+    @media (min-width:1120px){.stepper.stepper--cards button{grid-template-columns:1fr}.stepper.stepper--cards .brief__n{grid-row:auto;margin-bottom:.25rem}}
+    .stepper.stepper--cards button:hover{border-color:var(--c-primary);border-left-color:var(--c-accent);box-shadow:0 4px 14px rgba(31,58,95,.10)}
+    .stepper.stepper--cards button:focus-visible{outline:3px solid var(--c-secondary);outline-offset:3px}
+    .stepper.stepper--cards button.is-done{border-color:var(--c-border);border-left-color:var(--c-secondary)}
+    .stepper.stepper--cards button[aria-current="step"]{background:var(--c-primary);border-color:var(--c-primary);border-left-color:var(--c-accent);box-shadow:0 6px 18px rgba(31,58,95,.18)}
+    .stepper.stepper--cards button[aria-current="step"] strong,.stepper.stepper--cards button[aria-current="step"] .brief__r{color:#fff}
+    .stepper.stepper--cards button[aria-current="step"] .brief__n{background:#fff;color:var(--c-primary)}
+    .stepper.stepper--cards .brief__n{grid-row:span 2;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--c-primary);color:#fff;font:800 .875rem var(--f-main)}
+    .stepper.stepper--cards strong{color:var(--c-primary);font-size:.9375rem;line-height:1.3}
+    .stepper.stepper--cards .brief__r{font-size:var(--fs-small);color:var(--c-muted);line-height:1.4}
+    .annexe--thumb { overflow: hidden; }
+    .annexe__thumb-link { position: relative; display: block; margin: -1.25rem -1.25rem .5rem; overflow: hidden; border-bottom: 1px solid #DCE4EE; cursor: pointer; }
+    .annexe__thumb { display: block; width: 100%; max-width: none; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top center; transition: transform .3s ease; }
+    .annexe__thumb-link::before { content: ""; position: absolute; inset: 0; z-index: 1; background: rgba(31, 58, 95, .55); opacity: 0; transition: opacity .25s ease; }
+    .annexe__thumb-link::after { content: attr(data-hint) " →"; position: absolute; left: 50%; top: 50%; z-index: 2; transform: translate(-50%, -40%); padding: .55rem 1.1rem; border-radius: 999px; background: #fff; color: #1F3A5F; font-weight: 700; font-size: .95rem; white-space: nowrap; box-shadow: 0 6px 18px rgba(0, 0, 0, .2); opacity: 0; transition: opacity .25s ease, transform .25s ease; }
+    .annexe--thumb:hover .annexe__thumb, .annexe--thumb:focus-within .annexe__thumb { transform: scale(1.04); }
+    .annexe--thumb:hover .annexe__thumb-link::before, .annexe--thumb:focus-within .annexe__thumb-link::before { opacity: 1; }
+    .annexe--thumb:hover .annexe__thumb-link::after, .annexe--thumb:focus-within .annexe__thumb-link::after { opacity: 1; transform: translate(-50%, -50%); }
+    @media (prefers-reduced-motion: reduce) { .annexe__thumb, .annexe__thumb-link::before, .annexe__thumb-link::after { transition: none; } .annexe--thumb:hover .annexe__thumb, .annexe--thumb:focus-within .annexe__thumb { transform: none; } }
   </style>
 </head>
 <body>
@@ -120,16 +144,9 @@
         <div class="section-intro"><h2 id="titre-pro">Sur le terrain</h2><p class="lede">Missions menées chez Kisel Formation, à Belfort, auprès d’adultes en insertion, en reconversion ou en emploi.</p></div>
         <div class="carousel" role="region" aria-roledescription="carrousel" aria-label="Réalisations professionnelles" data-noun="réalisation">
           <div class="carousel__ui">
-            <nav aria-label="Réalisations professionnelles"><ol class="stepper stepper--numbers"><li><button type="button" aria-label="Aller à : Moodle" aria-current="step"><span class="stepper__n" aria-hidden="true">1</span><span class="stepper__l">Moodle</span></button></li><li><button type="button" aria-label="Aller à : Parcours hybrides"><span class="stepper__n" aria-hidden="true">2</span><span class="stepper__l">Parcours hybrides</span></button></li><li><button type="button" aria-label="Aller à : Coordination"><span class="stepper__n" aria-hidden="true">3</span><span class="stepper__l">Coordination</span></button></li><li><button type="button" aria-label="Aller à : Qualiopi"><span class="stepper__n" aria-hidden="true">4</span><span class="stepper__l">Qualiopi</span></button></li><li><button type="button" aria-label="Aller à : Offre de formation"><span class="stepper__n" aria-hidden="true">5</span><span class="stepper__l">Offre de formation</span></button></li></ol></nav>
+            <nav aria-label="Réalisations professionnelles : choisir une mission"><ol class="stepper stepper--cards"><li><button type="button" aria-current="step"><span class="brief__n" aria-hidden="true">1</span><strong>Structurer les parcours dans Moodle</strong><span class="brief__r">8 à 10 parcours par an, audit Qualiopi sans non-conformité</span></button></li><li><button type="button"><span class="brief__n" aria-hidden="true">2</span><strong>Concevoir des parcours hybrides</strong><span class="brief__r">Salariés, demandeurs d’emploi, reconversions : un scénario adapté à chaque public</span></button></li><li><button type="button"><span class="brief__n" aria-hidden="true">3</span><strong>Piloter sessions et examens</strong><span class="brief__r">≈ 120 stagiaires par an, 85&nbsp;% de réussite aux titres pro</span></button></li><li><button type="button"><span class="brief__n" aria-hidden="true">4</span><strong>Construire la démarche Qualiopi</strong><span class="brief__r">4 processus, 39 outils</span></button></li><li><button type="button"><span class="brief__n" aria-hidden="true">5</span><strong>Développer l’offre de formation</strong><span class="brief__r">Appels d’offres Région et Akto, dossiers de financement conformes</span></button></li></ol></nav>
             <div class="progress" role="progressbar" aria-label="Progression" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1" aria-valuetext="Réalisation 1 sur 5"><div class="progress__fill"></div></div>
           </div>
-          <ul class="brief" aria-label="Les 5 missions en bref">
-  <li><a href="#moodle"><span class="brief__n">1</span><strong>Structurer les parcours dans Moodle</strong><span class="brief__r">8 à 10 parcours par an, audit Qualiopi sans non-conformité</span></a></li>
-  <li><a href="#parcours-hybrides"><span class="brief__n">2</span><strong>Concevoir des parcours hybrides</strong><span class="brief__r">Salariés, demandeurs d’emploi, reconversions : un scénario adapté à chaque public</span></a></li>
-  <li><a href="#coordination"><span class="brief__n">3</span><strong>Piloter sessions et examens</strong><span class="brief__r">≈ 120 stagiaires par an, 85 % de réussite aux titres pro</span></a></li>
-  <li><a href="#qualiopi"><span class="brief__n">4</span><strong>Construire la démarche Qualiopi</strong><span class="brief__r">4 processus, 39 outils</span></a></li>
-  <li><a href="#offre-formation"><span class="brief__n">5</span><strong>Développer l’offre de formation</strong><span class="brief__r">Appels d’offres Région et Akto, dossiers de financement conformes</span></a></li>
-</ul>
           <div class="carousel__track">
             <article class="case" id="moodle" role="group" aria-roledescription="réalisation" aria-label="Réalisation 1 sur 5 : Structurer les parcours de formation dans Moodle" data-title="Structurer les parcours de formation dans Moodle">
               <p class="case__kicker">Architecture pédagogique</p>
@@ -288,21 +305,24 @@
       <div class="container">
         <div class="section-intro"><h2 id="titre-autres">Autres projets</h2><p class="lede">Des réalisations numériques, en complément.</p></div>
         <ul class="annexes">
-            <li class="annexe">
+            <li class="annexe annexe--thumb">
+              <a class="annexe__thumb-link" href="https://audreybrun-bit.github.io/Projet_RunSync/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" data-hint="Cliquer pour visiter le site"><img class="annexe__thumb" src="assets/img/Miniature_RunSync.jpg" width="1200" height="750" loading="lazy" alt="Page d’accueil du site RunSync : bandeau « Cours, progresse, innove » et trois tuiles d’avantages."></a>
               <p class="annexe__kicker">Programmation web</p>
               <h3 class="annexe__title">RunSync, site vitrine d’un produit fictif</h3>
               <p class="annexe__text">Un site de quatre pages en HTML, CSS et JavaScript, sans framework, avec simulateur de foulée et carrousel d’images.</p>
               <ul class="badges" aria-label="Compétences mobilisées"><li class="badge">HTML</li><li class="badge">CSS</li><li class="badge">JavaScript</li></ul>
               <a class="annexe__link" href="https://audreybrun-bit.github.io/Projet_RunSync/" target="_blank" rel="noopener">Visiter le site<span class="visually-hidden"> : RunSync, site vitrine d’un produit fictif (s’ouvre dans un nouvel onglet)</span> →</a>
             </li>
-            <li class="annexe">
+            <li class="annexe annexe--thumb">
+              <a class="annexe__thumb-link" href="https://audreybrun-bit.github.io/glossaire/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" data-hint="Cliquer pour voir l’étude de cas"><img class="annexe__thumb" src="assets/img/Miniature_Glossaire.jpg" width="1200" height="750" loading="lazy" alt="Page d’accueil du glossaire collaboratif : index des termes et dernières définitions."></a>
               <p class="annexe__kicker">Anglais professionnel</p>
               <h3 class="annexe__title">Un glossaire collaboratif en anglais</h3>
               <p class="annexe__text">Un glossaire numérique spécialisé, co-rédigé et relu entre pairs, présenté en vidéo.</p>
               <ul class="badges" aria-label="Compétences mobilisées"><li class="badge">Anglais</li><li class="badge">Travail collaboratif</li></ul>
               <a class="annexe__link" href="https://audreybrun-bit.github.io/glossaire/" target="_blank" rel="noopener">Voir l’étude de cas<span class="visually-hidden"> : Un glossaire collaboratif en anglais (s’ouvre dans un nouvel onglet)</span> →</a>
             </li>
-            <li class="annexe">
+            <li class="annexe annexe--thumb">
+              <a class="annexe__thumb-link" href="https://audreybrun-bit.github.io/tp-mkdocs-responsive-design/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" data-hint="Cliquer pour visiter le site"><img class="annexe__thumb" src="assets/img/Miniature_MkDocs.jpg" width="1200" height="750" loading="lazy" alt="Page d’accueil du site MkDocs « Les fondamentaux du Web Responsive » : menu, texte de présentation et illustration."></a>
               <p class="annexe__kicker">Documentation web</p>
               <h3 class="annexe__title">Une documentation responsive avec MkDocs</h3>
               <p class="annexe__text">Un site de documentation généré avec MkDocs et publié automatiquement en ligne.</p>
@@ -382,4 +402,3 @@
 </script>
 </body>
 </html>
- 
